@@ -1,0 +1,7 @@
+openai>=3.76
+ipykernel
+pandas
+openpyxl
+scikit-learn
+matplotlib
+scipy

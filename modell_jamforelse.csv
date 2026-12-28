@@ -1,0 +1,221 @@
+﻿modell,titel,artist,temperatur,korning,forsok,ok,ratt_svar,tonomfang,hoga_toner,tempo_text,langa_toner,sakerhet,motivering
+gemma3:4b,Have Yourself A Merry Little Christmas,Sam Smith,0.0,1,1,True,"```json
+{
+  ""tonomfang"": 3,
+  ""hoga_toner"": 3,
+  ""tempo_text"": 2,
+  ""langa_toner"": 4,
+  ""sakerhet"": 5,
+  ""motivering"": ""Låten har en relativt begränsad tonart och innehåller några höga toner, men är ganska långsam och har många textrader.""
+}
+```",3,3,2,4,5,"Låten har en relativt begränsad tonart och innehåller några höga toner, men är ganska långsam och har många textrader."
+gemma3:4b,Varning på stan,Magnus Uggla,0.0,1,1,True,"```json
+{
+  ""tonomfang"": 3,
+  ""hoga_toner"": 3,
+  ""tempo_text"": 3,
+  ""langa_toner"": 2,
+  ""sakerhet"": 5,
+  ""motivering"": ""En klassisk Uggla-låt med ett relativt brett tonregister och en ganska snabb text.""
+}
+```",3,3,3,2,5,En klassisk Uggla-låt med ett relativt brett tonregister och en ganska snabb text.
+gemma3:4b,När solen färgar juninatten,Sven-Ingvars,0.0,1,1,True,"```json
+{
+  ""tonomfang"": 3,
+  ""hoga_toner"": 3,
+  ""tempo_text"": 2,
+  ""langa_toner"": 4,
+  ""sakerhet"": 5,
+  ""motivering"": ""Låten har ett relativt stort tonomfang och innehåller några höga toner, men tempot är ganska långsamt och melodin är ganska uthållig.""
+}
+```",3,3,2,4,5,"Låten har ett relativt stort tonomfang och innehåller några höga toner, men tempot är ganska långsamt och melodin är ganska uthållig."
+gemma3:4b,O Holy Night,Josh Groban,0.0,1,1,True,"```json
+{
+  ""tonomfang"": 4,
+  ""hoga_toner"": 5,
+  ""tempo_text"": 3,
+  ""langa_toner"": 3,
+  ""sakerhet"": 5,
+  ""motivering"": ""Låten har ett stort tonomfang och många höga toner, vilket är en utmaning för en amatör.""
+}
+```",4,5,3,3,5,"Låten har ett stort tonomfang och många höga toner, vilket är en utmaning för en amatör."
+gemma3:4b,Mo Money Mo Problems,"The Notorious B.I.G., Mase, Diddy",0.0,1,1,True,"```json
+{
+  ""tonomfang"": 3,
+  ""hoga_toner"": 4,
+  ""tempo_text"": 5,
+  ""langa_toner"": 2,
+  ""sakerhet"": 5,
+  ""motivering"": ""Låten har ett betydande tonomfang och många höga toner, särskilt i refrängen. Tempon är snabbt med mycket text och rap.""
+}
+```",3,4,5,2,5,"Låten har ett betydande tonomfang och många höga toner, särskilt i refrängen. Tempon är snabbt med mycket text och rap."
+gemma3:4b,Jolene,Dolly Parton,0.0,1,1,True,"```json
+{
+  ""tonomfang"": 3,
+  ""hoga_toner"": 3,
+  ""tempo_text"": 2,
+  ""langa_toner"": 4,
+  ""sakerhet"": 5,
+  ""motivering"": ""Låten har ett relativt stort tonomfang och innehåller några höga toner, men tempot är ganska långsamt och melodin är ganska uthållig.""
+}
+```",3,3,2,4,5,"Låten har ett relativt stort tonomfang och innehåller några höga toner, men tempot är ganska långsamt och melodin är ganska uthållig."
+gemma3:4b,It's Raining Men,The Weather Girls,0.0,1,1,True,"```json
+{
+  ""tonomfang"": 3,
+  ""hoga_toner"": 4,
+  ""tempo_text"": 3,
+  ""langa_toner"": 2,
+  ""sakerhet"": 5,
+  ""motivering"": ""Låten har ett varierat tonomfang och några höga toner, särskilt i refrängen, men är relativt enkel i sin melodi.""
+}
+```",3,4,3,2,5,"Låten har ett varierat tonomfang och några höga toner, särskilt i refrängen, men är relativt enkel i sin melodi."
+gemma3:4b,Sweet Home Alabama,Lynyrd Skynyrd,0.0,1,1,True,"```json
+{
+  ""tonomfang"": 3,
+  ""hoga_toner"": 4,
+  ""tempo_text"": 3,
+  ""langa_toner"": 2,
+  ""sakerhet"": 5,
+  ""motivering"": ""Låten har ett relativt stort tonomfang och några höga toner, men tempot är ganska stabilt och texten är ganska enkel att följa.""
+}
+```",3,4,3,2,5,"Låten har ett relativt stort tonomfang och några höga toner, men tempot är ganska stabilt och texten är ganska enkel att följa."
+gemma3:4b,Don't Stop Believin',Journey,0.0,1,1,True,"```json
+{
+  ""tonomfang"": 4,
+  ""hoga_toner"": 4,
+  ""tempo_text"": 3,
+  ""langa_toner"": 3,
+  ""sakerhet"": 5,
+  ""motivering"": ""Låten har ett stort tonomfang och flera höga toner, men tempot är relativt stabilt med en del text.""
+}
+```",4,4,3,3,5,"Låten har ett stort tonomfang och flera höga toner, men tempot är relativt stabilt med en del text."
+gemma3:4b,Varje gång jag ser dig,Lisa Nilsson,0.0,1,1,True,"```json
+{
+  ""tonomfang"": 3,
+  ""hoga_toner"": 2,
+  ""tempo_text"": 2,
+  ""langa_toner"": 4,
+  ""sakerhet"": 5,
+  ""motivering"": ""Låten har ett relativt stort tonomfang och innehåller några höga toner, men tempot är ganska långsamt och melodin är ganska uthållig.""
+}
+```",3,2,2,4,5,"Låten har ett relativt stort tonomfang och innehåller några höga toner, men tempot är ganska långsamt och melodin är ganska uthållig."
+gemma3:4b,Born To Be Wild,Steppenwolf,0.0,1,1,True,"```json
+{
+  ""tonomfang"": 3,
+  ""hoga_toner"": 4,
+  ""tempo_text"": 3,
+  ""langa_toner"": 2,
+  ""sakerhet"": 5,
+  ""motivering"": ""Låten har ett relativt stort tonomfang och några höga toner, men tempot är inte extremt snabbt och melodin är ganska enkel.""
+}
+```",3,4,3,2,5,"Låten har ett relativt stort tonomfang och några höga toner, men tempot är inte extremt snabbt och melodin är ganska enkel."
+gemma3:4b,Last Christmas,Wham!,0.0,1,1,True,"```json
+{
+  ""tonomfang"": 3,
+  ""hoga_toner"": 3,
+  ""tempo_text"": 2,
+  ""langa_toner"": 2,
+  ""sakerhet"": 5,
+  ""motivering"": ""Låten har ett relativt begränsat tonomfang och inga extremt höga toner, men texten är ganska långsam och innehåller några repetitiva partier.""
+}
+```",3,3,2,2,5,"Låten har ett relativt begränsat tonomfang och inga extremt höga toner, men texten är ganska långsam och innehåller några repetitiva partier."
+gemma3:4b,Take on Me,a-ha,0.0,1,1,True,"```json
+{
+  ""tonomfang"": 3,
+  ""hoga_toner"": 4,
+  ""tempo_text"": 3,
+  ""langa_toner"": 2,
+  ""sakerhet"": 5,
+  ""motivering"": ""Låten har en ganska stor tonvariation och några utmanande höga toner, men tempot är relativt stabilt och texten är ganska enkel.""
+}
+```",3,4,3,2,5,"Låten har en ganska stor tonvariation och några utmanande höga toner, men tempot är relativt stabilt och texten är ganska enkel."
+gemma3:4b,White Christmas,Josh Groban,0.0,1,1,True,"```json
+{
+  ""tonomfang"": 3,
+  ""hoga_toner"": 3,
+  ""tempo_text"": 2,
+  ""langa_toner"": 4,
+  ""sakerhet"": 5,
+  ""motivering"": ""Låten har ett relativt stort tonomfang och innehåller några höga toner, men tempot är ganska långsamt och texten är ganska enkel.""
+}
+```",3,3,2,4,5,"Låten har ett relativt stort tonomfang och innehåller några höga toner, men tempot är ganska långsamt och texten är ganska enkel."
+gemma3:4b,Bad Moon Rising,Creedence Clearwater Revival,0.0,1,1,True,"```json
+{
+  ""tonomfang"": 3,
+  ""hoga_toner"": 2,
+  ""tempo_text"": 3,
+  ""langa_toner"": 2,
+  ""sakerhet"": 5,
+  ""motivering"": ""Låten har ett rimligt tonomfang, några höga toner i refrängen, ett medelfast tempo och en relativt enkel melodi.""
+}
+```",3,2,3,2,5,"Låten har ett rimligt tonomfang, några höga toner i refrängen, ett medelfast tempo och en relativt enkel melodi."
+gemma3:4b,Wonderwall,Oasis,0.0,1,1,True,"```json
+{
+  ""tonomfang"": 3,
+  ""hoga_toner"": 2,
+  ""tempo_text"": 3,
+  ""langa_toner"": 2,
+  ""sakerhet"": 5,
+  ""motivering"": ""Låten har ett relativt begränsat tonomfang och få tydliga höga toner, men tempot är ganska snabbt med en del text.""
+}
+```",3,2,3,2,5,"Låten har ett relativt begränsat tonomfang och få tydliga höga toner, men tempot är ganska snabbt med en del text."
+gemma3:4b,X Gon' Give It To Ya,DMX,0.0,1,1,True,"```json
+{
+  ""tonomfang"": 3,
+  ""hoga_toner"": 4,
+  ""tempo_text"": 5,
+  ""langa_toner"": 2,
+  ""sakerhet"": 5,
+  ""motivering"": ""Låten har ett relativt stort tonomfang och innehåller flera höga toner, särskilt i refrängen. Tempon är snabbt med mycket text och rappart.""
+}
+```",3,4,5,2,5,"Låten har ett relativt stort tonomfang och innehåller flera höga toner, särskilt i refrängen. Tempon är snabbt med mycket text och rappart."
+gemma3:4b,Dancing Queen,ABBA,0.0,1,1,True,"```json
+{
+  ""tonomfang"": 3,
+  ""hoga_toner"": 3,
+  ""tempo_text"": 2,
+  ""langa_toner"": 2,
+  ""sakerhet"": 5,
+  ""motivering"": ""Låten har ett rimligt tonomfang och några höga toner, men tempot är relativt långsamt och texten är ganska enkel.""
+}
+```",3,3,2,2,5,"Låten har ett rimligt tonomfang och några höga toner, men tempot är relativt långsamt och texten är ganska enkel."
+gemma3:4b,Highway to Hell,AC/DC,0.0,1,1,True,"```json
+{
+  ""tonomfang"": 4,
+  ""hoga_toner"": 4,
+  ""tempo_text"": 3,
+  ""langa_toner"": 2,
+  ""sakerhet"": 5,
+  ""motivering"": ""Låten har ett stort tonomfang och många höga toner, samt en relativt snabb takt och en del text.""
+}
+```",4,4,3,2,5,"Låten har ett stort tonomfang och många höga toner, samt en relativt snabb takt och en del text."
+gemma3:4b,California Love,"2Pac, Roger, Dr. Dre",0.0,1,1,True,"```json
+{
+  ""tonomfang"": 3,
+  ""hoga_toner"": 4,
+  ""tempo_text"": 5,
+  ""langa_toner"": 2,
+  ""sakerhet"": 5,
+  ""motivering"": ""Låten har ett relativt stort tonomfang och innehåller flera höga toner, särskilt i refrängen. Tempon är snabbt med mycket text och rap.""
+}
+```",3,4,5,2,5,"Låten har ett relativt stort tonomfang och innehåller flera höga toner, särskilt i refrängen. Tempon är snabbt med mycket text och rap."
+qwen2.5:7b,Have Yourself A Merry Little Christmas,Sam Smith,0.0,1,1,True,"{""tonomfang"": 2, ""hoga_toner"": 1, ""tempo_text"": 2, ""langa_toner"": 2, ""sakerhet"": 4, ""motivering"": ""Låten har en relativt låg tonomfang och tempo, vilket gör den lättare att hantera. Det finns inga höga toner och texten är enkel.""}",2,1,2,2,4,"Låten har en relativt låg tonomfang och tempo, vilket gör den lättare att hantera. Det finns inga höga toner och texten är enkel."
+qwen2.5:7b,Varning på stan,Magnus Uggla,0.0,1,1,True,"{""tonomfang"": 3, ""hoga_toner"": 2, ""tempo_text"": 2, ""langa_toner"": 2, ""sakerhet"": 4, ""motivering"": ""Låten har en tillgänglig tonomfang men inkluderar några höga toner i refrängen. Tempoet är medelhastigt och texten är enklare.""}",3,2,2,2,4,Låten har en tillgänglig tonomfang men inkluderar några höga toner i refrängen. Tempoet är medelhastigt och texten är enklare.
+qwen2.5:7b,När solen färgar juninatten,Sven-Ingvars,0.0,1,1,True,"{""tonomfang"": 3, ""hoga_toner"": 2, ""tempo_text"": 2, ""langa_toner"": 3, ""sakerhet"": 4, ""motivering"": ""Låten har en rimlig tonomfang men kan vara svårare att hålla tonen på i vissa delar. Tempo och mängd text är inte alltför utmanande.""}",3,2,2,3,4,Låten har en rimlig tonomfang men kan vara svårare att hålla tonen på i vissa delar. Tempo och mängd text är inte alltför utmanande.
+qwen2.5:7b,O Holy Night,Josh Groban,0.0,1,1,True,"{""tonomfang"": 4, ""hoga_toner"": 3, ""tempo_text"": 2, ""langa_toner"": 4, ""sakerhet"": 4, ""motivering"": ""Låten har en relativt stor tonomfang och långa toner, men inte så mycket höga toner. Tempoet är långtids och texten är enklare.""}",4,3,2,4,4,"Låten har en relativt stor tonomfang och långa toner, men inte så mycket höga toner. Tempoet är långtids och texten är enklare."
+qwen2.5:7b,Mo Money Mo Problems,"The Notorious B.I.G., Mase, Diddy",0.0,1,1,True,"{""tonomfang"": 4, ""hoga_toner"": 3, ""tempo_text"": 2, ""langa_toner"": 2, ""sakerhet"": 4, ""motivering"": ""Låten har en relativt stor tonomfang och några höga toner i refrängen, men tempoet är snabbt och texten är mängdssam.""}",4,3,2,2,4,"Låten har en relativt stor tonomfang och några höga toner i refrängen, men tempoet är snabbt och texten är mängdssam."
+qwen2.5:7b,Jolene,Dolly Parton,0.0,1,1,True,"{""tonomfang"": 3, ""hoga_toner"": 2, ""tempo_text"": 1, ""langa_toner"": 2, ""sakerhet"": 4, ""motivering"": ""Låten har en rimlig tonomfang men kräver några höga toner i refrängen. Tempoet är långtids och texten är enkel.""}",3,2,1,2,4,Låten har en rimlig tonomfang men kräver några höga toner i refrängen. Tempoet är långtids och texten är enkel.
+qwen2.5:7b,It's Raining Men,The Weather Girls,0.0,1,1,True,"{""tonomfang"": 3, ""hoga_toner"": 2, ""tempo_text"": 1, ""langa_toner"": 2, ""sakerhet"": 4, ""motivering"": ""Låten har en mättad tonomfang, inga mycket höga toner, långt tempo och enkel melodi. Jag känner till låten.""}",3,2,1,2,4,"Låten har en mättad tonomfang, inga mycket höga toner, långt tempo och enkel melodi. Jag känner till låten."
+qwen2.5:7b,Sweet Home Alabama,Lynyrd Skynyrd,0.0,1,1,True,"{""tonomfang"": 4, ""hoga_toner"": 3, ""tempo_text"": 2, ""langa_toner"": 2, ""sakerhet"": 4, ""motivering"": ""Låten har en tydlig tonomfang, med både låga och höga toner. Tempoet är snabbt och texten är mängd, men tonerna är inte alltför långa.""}",4,3,2,2,4,"Låten har en tydlig tonomfang, med både låga och höga toner. Tempoet är snabbt och texten är mängd, men tonerna är inte alltför långa."
+qwen2.5:7b,Don't Stop Believin',Journey,0.0,1,1,True,"{""tonomfang"": 3, ""hoga_toner"": 4, ""tempo_text"": 2, ""langa_toner"": 3, ""sakerhet"": 5, ""motivering"": ""Låten har en mättad tonomfang men med många höga noter i refrängen. Tempoet är mättat och texten är enklare. Låten har en lång melodi med uthållna noter.""}",3,4,2,3,5,Låten har en mättad tonomfang men med många höga noter i refrängen. Tempoet är mättat och texten är enklare. Låten har en lång melodi med uthållna noter.
+qwen2.5:7b,Varje gång jag ser dig,Lisa Nilsson,0.0,1,1,True,"{""tonomfang"": 3, ""hoga_toner"": 2, ""tempo_text"": 2, ""langa_toner"": 2, ""sakerhet"": 4, ""motivering"": ""Låten har en rimlig tonomfang, inga mycket höga toner och ett normalt tempo. Det är enkelt att följa med på musiken.""}",3,2,2,2,4,"Låten har en rimlig tonomfang, inga mycket höga toner och ett normalt tempo. Det är enkelt att följa med på musiken."
+qwen2.5:7b,Born To Be Wild,Steppenwolf,0.0,1,1,True,"{""tonomfang"": 4, ""hoga_toner"": 3, ""tempo_text"": 2, ""langa_toner"": 3, ""sakerhet"": 4, ""motivering"": ""Låten har en rolig tonomfang, med både låga och höga toner. Tempoet är snabbt och texten är mängd, men inte så mycket att det blir svårt att följa.""}",4,3,2,3,4,"Låten har en rolig tonomfang, med både låga och höga toner. Tempoet är snabbt och texten är mängd, men inte så mycket att det blir svårt att följa."
+qwen2.5:7b,Last Christmas,Wham!,0.0,1,1,True,"{""tonomfang"": 3, ""hoga_toner"": 2, ""tempo_text"": 1, ""langa_toner"": 2, ""sakerhet"": 4, ""motivering"": ""Låten har en rimlig tonomfang, inga mycket höga toner och ett långsamt tempo. Sakenhet baseras på min erfarenhet av låten.""}",3,2,1,2,4,"Låten har en rimlig tonomfang, inga mycket höga toner och ett långsamt tempo. Sakenhet baseras på min erfarenhet av låten."
+qwen2.5:7b,Take on Me,a-ha,0.0,1,1,True,"{""tonomfang"": 4, ""hoga_toner"": 5, ""tempo_text"": 2, ""langa_toner"": 3, ""sakerhet"": 4, ""motivering"": ""Låten har en stort tonomfang och många höga toner i refrängen, men tempoet är mättat.""}",4,5,2,3,4,"Låten har en stort tonomfang och många höga toner i refrängen, men tempoet är mättat."
+qwen2.5:7b,White Christmas,Josh Groban,0.0,1,1,True,"{""tonomfang"": 3, ""hoga_toner"": 2, ""tempo_text"": 1, ""langa_toner"": 3, ""sakerhet"": 4, ""motivering"": ""Låten har en rimlig tonomfang men några höga toner i refrängen. Tempoet är långtids och texten är enkel. Låten har en viss uthållighet i tonerna men inte så mycket utsmyckning.""}",3,2,1,3,4,Låten har en rimlig tonomfang men några höga toner i refrängen. Tempoet är långtids och texten är enkel. Låten har en viss uthållighet i tonerna men inte så mycket utsmyckning.
+qwen2.5:7b,Bad Moon Rising,Creedence Clearwater Revival,0.0,1,1,True,"{""tonomfang"": 4, ""hoga_toner"": 3, ""tempo_text"": 2, ""langa_toner"": 3, ""sakerhet"": 4, ""motivering"": ""Låten har en tydlig tonomfang, med både låga och höga toner. Tempoet är medellångt och texten är inte så omfattande.""}",4,3,2,3,4,"Låten har en tydlig tonomfang, med både låga och höga toner. Tempoet är medellångt och texten är inte så omfattande."
+qwen2.5:7b,Wonderwall,Oasis,0.0,1,1,True,"{""tonomfang"": 3, ""hoga_toner"": 4, ""tempo_text"": 2, ""langa_toner"": 2, ""sakerhet"": 4, ""motivering"": ""Låten har en god tonomfang, men höga toner i refrängen kan vara utmanande. Tempo är mättat och melodi är enkel.""}",3,4,2,2,4,"Låten har en god tonomfang, men höga toner i refrängen kan vara utmanande. Tempo är mättat och melodi är enkel."
+qwen2.5:7b,X Gon' Give It To Ya,DMX,0.0,1,1,True,"{""tonomfang"": 4, ""hoga_toner"": 3, ""tempo_text"": 2, ""langa_toner"": 2, ""sakerhet"": 4, ""motivering"": ""Låten har en tydlig tonomfang, med både låga och höga toner. Tempoet är snabbt och texten är relativt omfattande, men inte så mycket att det blir svårt att följa.""}",4,3,2,2,4,"Låten har en tydlig tonomfang, med både låga och höga toner. Tempoet är snabbt och texten är relativt omfattande, men inte så mycket att det blir svårt att följa."
+qwen2.5:7b,Dancing Queen,ABBA,0.0,1,1,True,"{""tonomfang"": 3, ""hoga_toner"": 4, ""tempo_text"": 2, ""langa_toner"": 2, ""sakerhet"": 5, ""motivering"": ""Låten har en mättad tonomfang men höga toner i refrängen. Tempo är tillgängligt men texten är inte så komplex.""}",3,4,2,2,5,Låten har en mättad tonomfang men höga toner i refrängen. Tempo är tillgängligt men texten är inte så komplex.
+qwen2.5:7b,Highway to Hell,AC/DC,0.0,1,1,True,"{""tonomfang"": 5, ""hoga_toner"": 5, ""tempo_text"": 5, ""langa_toner"": 3, ""sakerhet"": 5, ""motivering"": ""Låten har ett stort tonomfang, mycket höga toner i refrängen, snabb tempo och många textuttryck.""}",5,5,5,3,5,"Låten har ett stort tonomfang, mycket höga toner i refrängen, snabb tempo och många textuttryck."
+qwen2.5:7b,California Love,"2Pac, Roger, Dr. Dre",0.0,1,1,True,"{""tonomfang"": 4, ""hoga_toner"": 3, ""tempo_text"": 2, ""langa_toner"": 3, ""sakerhet"": 4, ""motivering"": ""Låten har en rolig tonomfang, med både låga och höga toner. Tempoet är medellångt och texten är inte så omfattande.""}",4,3,2,3,4,"Låten har en rolig tonomfang, med både låga och höga toner. Tempoet är medellångt och texten är inte så omfattande."

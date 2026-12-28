@@ -1,0 +1,91 @@
+﻿titel,artist,genre,track_id,tempo,energy,danceability,valence
+Bohemian Rhapsody,Queen,rock,4u7EnebtmKWzUH433cf5Qv,71.105,0.404,0.414,0.224
+Livin' On A Prayer,Bon Jovi,rock,37ZJ0p5Jm13JPevGcx4SkF,122.511,0.887,0.532,0.795
+It's My Life,Bon Jovi,rock,0v1XpBHnsbkCn7iJ9Ucr1l,119.992,0.913,0.551,0.544
+Sweet Child O' Mine,Guns N' Roses,rock,7o2CTH4ctstm8TNelqjb51,125.116,0.91,0.454,0.629
+Highway to Hell,AC/DC,rock,2zYzyRzz6pRmhPzyfMEC8s,115.728,0.913,0.574,0.423
+Don't Stop Believin',Journey,rock,4bHsxqR3GMrXTxEPLuK5ue,118.852,0.748,0.5,0.514
+Eye of the Tiger,Survivor,rock,2KH16WveTQWT6KOG9Rg6e2,108.873,0.599,0.817,0.548
+Smoke On The Water,Deep Purple,rock,5MMnwYs0hIxkENRsbkWJ2G,114.169,0.676,0.598,0.805
+Born To Be Wild,Steppenwolf,rock,63OFKbMaZSDZ4wtesuuq6f,145.928,0.71,0.438,0.53
+Summer Of '69,Bryan Adams,rock,0GONea6G2XdnHWjNZd6zt3,139.131,0.834,0.508,0.774
+Wonderwall,Oasis,rock,5qqabIl2vWzo9ApSC317sa,174.302,0.896,0.378,0.469
+Creep,Radiohead,rock,70LcF31zb1H0PyJoS1Sx1r,91.844,0.43,0.515,0.104
+I Don't Want to Miss a Thing,Aerosmith,rock,6lEuFGrUqR9Yc6hSsHPnYP,121.16,0.649,0.39,0.144
+I Was Made For Lovin' You,KISS,rock,7dEKwMoUZCpvUFLLuJQjju,128.518,0.856,0.708,0.902
+Nothing Else Matters,Metallica,rock,0nLiqZ6A27jJri2VCalIUs,142.352,0.362,0.553,0.158
+Thriller,Michael Jackson,pop,7azo4rpSUh8nXgtonC6Pkq,118.427,0.887,0.764,0.72
+Girls Just Want to Have Fun,Cyndi Lauper,pop,4y1LsJpmMti1PfRQV9AWWe,120.372,0.799,0.71,0.725
+Take on Me,a-ha,pop,2WfaOiMkCvy7F5fcp2zZ8L,84.412,0.902,0.573,0.876
+I Want It That Way,Backstreet Boys,pop,47BBI51FKFwOMlIiX6m8ya,99.039,0.694,0.689,0.482
+Sweet Dreams,"Eurythmics, Annie Lennox, Dave Stewart",pop,1TfqLAPs4K3s2rJMoCokcS,125.135,0.711,0.692,0.875
+Never Gonna Give You Up,Rick Astley,pop,4cOdK2wGLETKBW3PvgPWqT,113.309,0.939,0.721,0.914
+I'm Still Standing,Elton John,pop,1jDJFeK9x3OZboIAHsY9k2,176.808,0.904,0.504,0.772
+Dancing Queen,ABBA,pop,0GjEhVFGZW8afUYGChu3Rr,100.804,0.87,0.543,0.754
+What's Love Got to Do with It,Tina Turner,pop,4kOfxxnW1ukZdsNbCKY9br,97.84,0.406,0.851,0.792
+Livin' la Vida Loca,Ricky Martin,pop,0Ph6L4l8dYUuXFmb71Ajnd,178.043,0.954,0.425,0.933
+Stayin Alive,Bee Gees,pop,5ubvP9oKmxLUVq506fgLhk,103.564,0.773,0.702,0.953
+I Will Survive,Gloria Gaynor,pop,7rIovIsXE6kMn629b7kDig,116.935,0.775,0.77,0.802
+YMCA,Village People,pop,54OR1VDpfkBuOY5zZjhZAY,126.653,0.969,0.723,0.728
+It's Raining Men,The Weather Girls,pop,5g6nzsOxwxdoj6sqAl0NXB,136.27,0.925,0.682,0.611
+Sweet Caroline,Neil Diamond,pop,62AuGbAkt8Ox2IrFFb8GKV,63.05,0.127,0.529,0.578
+Jolene,Dolly Parton,country,2SpEHTbUuebeLkgs9QB7Ue,110.578,0.537,0.674,0.809
+Islands in the Stream,"Dolly Parton, Kenny Rogers",country,4mnOVRRXsaqg9Nb041xR8u,203.989,0.473,0.592,0.741
+"Take Me Home, Country Roads",John Denver,country,1QbOvACeYanja5pbnJbAmk,82.204,0.43,0.38,0.547
+The Gambler,Kenny Rogers,country,5KqldkCunQ2rWxruMEtGh0,87.04,0.501,0.671,0.86
+Man! I Feel Like A Woman!,Shania Twain,country,6sxptembJVty4sNtcPMAVz,124.882,0.639,0.657,0.674
+Achy Breaky Heart,Billy Ray Cyrus,country,2EoIt9vdgFRNW03u5IvFsQ,121.808,0.563,0.8,0.961
+"Hey, Good Lookin'","Hank Williams, Drifting Cowboys",country,0deAIqyKFFw55JDMGWTcdA,140.962,0.36,0.777,0.887
+King Of The Road,Roger Miller,country,1CfnMFQtuay15XHlNGpCQa,118.289,0.366,0.69,0.544
+Before He Cheats,Carrie Underwood,country,0ZUo4YjG4saFnEJhdWp9Bt,147.905,0.749,0.519,0.29
+Wagon Wheel,Darius Rucker,country,3xdjjKMcMOFgo1eQrfbogM,148.096,0.66,0.537,0.574
+Sweet Home Alabama,Lynyrd Skynyrd,country,7e89621JPkKaeDSTQ3avtg,97.798,0.605,0.596,0.886
+Have You Ever Seen The Rain,Creedence Clearwater Revival,country,2LawezPeJhN4AWuSB0GtAU,116.109,0.697,0.741,0.774
+Bad Moon Rising,Creedence Clearwater Revival,country,20OFwXhEXf12DzwXmaV7fj,178.946,0.774,0.508,0.942
+Hotel California,Eagles,country,40riOy7x9W7GXjyGp4pjAv,147.125,0.508,0.579,0.609
+Life is a Highway,Rascal Flatts,country,2Fs18NaCDuluPG1DHGw1XG,103.027,0.952,0.582,0.655
+Gangsta's Paradise,"Coolio, L.V.",hiphop,1DIXPcTDzTj8ZMHt3PDt8p,79.975,0.514,0.647,0.386
+California Love,"2Pac, Roger, Dr. Dre",hiphop,3ia3dJETSOllPsv3LJkE35,91.519,0.85,0.763,0.761
+Changes,"2Pac, Talent",hiphop,1ofhfV90EnYhEr7Un2fWiv,111.113,0.665,0.865,0.331
+Hypnotize,The Notorious B.I.G.,hiphop,7KwZNVEaqikRSBSpyhXK2j,93.941,0.697,0.901,0.67
+Mo Money Mo Problems,"The Notorious B.I.G., Mase, Diddy",hiphop,4INDiWSKvqSKDEu7mh8HFz,104.536,0.884,0.845,0.904
+Lose Yourself,Eminem,hiphop,1v7L65Lzy0j0vdpRjJewt1,171.355,0.735,0.686,0.0596
+In Da Club,50 Cent,hiphop,7iL6o9tox1zgHpKUfh9vuC,90.051,0.713,0.899,0.777
+Still D.R.E.,"Dr. Dre, Snoop Dogg",hiphop,503OTo2dSqe7qk76rgsbep,93.431,0.775,0.816,0.527
+Drop It Like It's Hot,"Snoop Dogg, Pharrell Williams",hiphop,2NBQmPrOEEjA8VbeWOQGxO,91.979,0.632,0.888,0.662
+Jump Around,House Of Pain,hiphop,7L93GESzq43UkKUt5FsOCq,106.929,0.823,0.811,0.827
+Walk This Way,"Run–D.M.C., Aerosmith",hiphop,6qUEOWqOzu1rLPUPQ1ECpx,105.448,0.711,0.761,0.947
+I Gotta Feeling,Black Eyed Peas,hiphop,6KDNxqCFmCGu0yd27xvnSG,127.973,0.793,0.746,0.656
+X Gon' Give It To Ya,DMX,hiphop,1zzxoZVylsna2BQB65Ppcb,95.027,0.899,0.761,0.673
+Feel Good Inc.,Gorillaz,hiphop,0d28khcov6AiegSCpG5TuT,138.559,0.705,0.818,0.772
+Insane in the Brain,Cypress Hill,hiphop,1oTHteQbmJw15rPxPVXUTv,102.304,0.611,0.897,0.769
+"Juni, Juli, Augusti",Gyllene Tider,svenska hits,2AXTRWWGTwgp0Ud8cPzT5S,124.698,0.898,0.288,0.53
+Kärleken är evig,Lena Philipsson,svenska hits,6O0DtbGGeDMBSGBDhFCxrG,137.957,0.932,0.643,0.504
+Varje gång jag ser dig,Lisa Nilsson,svenska hits,7fHvI0zoz7nP0dSoiv7ntt,110.884,0.882,0.751,0.526
+Högt över havet,Arja Saijonmaa,svenska hits,4J5KXnvaoSPa7yHrsNnqda,116.066,0.851,0.737,0.953
+När solen färgar juninatten,Sven-Ingvars,svenska hits,1eEcwtd7gjJlpcWn4rOIjY,80.64,0.361,0.394,0.486
+En dag på stranden,Tomas Ledin,svenska hits,5Hup9929IAMtVWPWcwMtu4,113.961,0.482,0.813,0.886
+Så skimrande var aldrig havet,Marie Fredriksson,svenska hits,4p1LKZie1pNqfzzCYRrqmD,59.714,0.155,0.273,0.0499
+Varning på stan,Magnus Uggla,svenska hits,1qtDvDOyp6799q3xZPkuo1,151.772,0.575,0.591,0.964
+Vatten,Robert Broberg,svenska hits,5iLvprNgPn14wije5V6djv,169.967,0.535,0.592,0.564
+Växeln hallå,Janne Lucas,svenska hits,61hgZt5HEewtSjxibp01Vy,132.359,0.886,0.694,0.874
+Fyra Bugg & en Coca-Cola,Lotta Engberg,svenska hits,4UuKT9xgMQQUPD3VWRGLJb,84.188,0.94,0.567,0.967
+En dag,Tommy Nilsson,svenska hits,5Cmwme624iKaqaSKTLcBWP,94.92,0.862,0.573,0.689
+Husvagn,Galenskaparna & After Shave,svenska hits,4Aiq1x5rny8OEAxQlpPdhW,106.366,0.479,0.72,0.781
+Hos dig är jag underbar,Patrik Isaksson,svenska hits,0wnKNQ5YfXy1QTVC8yjkaq,135.969,0.677,0.498,0.33
+Det är inte lätt att vara ödmjuk,"Mats Rådberg, Rankarna",svenska hits,0CXUOQZfm3X95jJNHFfb6f,166.076,0.477,0.469,0.564
+Last Christmas,Wham!,christmas hits,2FRnf9qhLbvw8fu4IBXx78,107.682,0.478,0.735,0.947
+Rockin' Around The Christmas Tree,Brenda Lee,christmas hits,2EjXfH91m7f8HiJN1yQg97,67.196,0.472,0.589,0.898
+Let It Snow! Let It Snow! Let It Snow!,Dean Martin,christmas hits,2uFaJJtFpPDc5Pa95XzTvg,134.009,0.24,0.451,0.701
+White Christmas,Josh Groban,christmas hits,1euNQNgkRPOQogKvH6X3vG,114.174,0.27,0.239,0.0557
+Santa Claus Is Comin' To Town,The Temptations,christmas hits,2uPRU195hcrnLK4P2HOlDl,129.891,0.679,0.642,0.886
+Driving Home for Christmas,Chris Rea,christmas hits,0LTHSDNYGLT7ip4r0l4tFJ,180.183,0.583,0.513,0.866
+Feliz Navidad,Kacey Musgraves,christmas hits,0Q8L3edvNAAJ3CWgp1HxOO,131.174,0.566,0.724,0.873
+Run Rudolph Run,Chuck Berry,christmas hits,2pnPe4pJtq7689i5ydzvJJ,152.132,0.715,0.681,0.957
+It's Beginning to Look a Lot like Christmas,Michael Bublé,christmas hits,5a1iz510sv2W9Dt1MvFd5R,94.775,0.214,0.339,0.363
+Have Yourself A Merry Little Christmas,Sam Smith,christmas hits,70OBbABoKsOjKPfZYlIEHZ,75.25,0.178,0.438,0.344
+"Baby, It's Cold Outside",Dean Martin,christmas hits,05n0nDLQGYWuR2vDP0sfCK,129.581,0.196,0.439,0.525
+O Holy Night,Josh Groban,christmas hits,1QT8jsU78e4A3gytCQX6Pm,84.855,0.342,0.162,0.0755
+Rudolph The Red-Nosed Reindeer,Dean Martin,christmas hits,17nDlhzkugUzcc4KLkn1OB,136.47,0.201,0.478,0.857
+Fairytale of New York,"The Pogues, Kirsty MacColl",christmas hits,2ZYRiFEv1F363SSoQRVlwN,117.916,0.346,0.38,0.358
+Mer jul,Adolphson & Falk,christmas hits,6UbwfQeAEzhnolDwXiPowY,160.865,0.747,0.583,0.662
