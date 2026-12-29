@@ -1,0 +1,343 @@
+﻿tid,test,namn,formaga,favoriter,temperatur,blandad,svar
+2026-12-29 13:15:11,låtval,person1,2.0,Don't Stop Believin' | Varje gång jag ser dig | I Gotta Feeling,0.0,True,"```json
+{
+  ""latar"": [""Vatten"", ""Varje gång jag ser dig"", ""Sweet Dreams"", ""Eye of the Tiger"", ""Hey, Good Lookin'""],
+  ""motivering"": ""Låtar med låg svårighet som passar personens smak och sångförmåga.""
+}
+```"
+2026-12-29 13:18:44,låtval,person1,2.0,Don't Stop Believin' | Varje gång jag ser dig | I Gotta Feeling,0.7,True,"```json
+{
+  ""latar"": [""Don't Stop Believin'"", ""Eye of the Tiger"", ""King Of The Road"", ""Varje gång jag ser dig"", ""Sweet Caroline""],
+  ""motivering"": ""Baserat på personens sångförmåga (2/5) och favoritlåtar, dessa låtar har en lämplig svårighetsgrad och passar in i deras musikaliska smak.""
+}
+```"
+2026-12-29 13:21:14,låtval,person1,2.0,Don't Stop Believin' | Varje gång jag ser dig | I Gotta Feeling,1.2,True,"```json
+{
+  ""latar"": [
+    ""Vatten"",
+    ""Creep"",
+    ""Summer Of '69"",
+    ""What's Love Got to Do with It"",
+    ""Don't Stop Believin'""
+  ],
+  ""motivering"": ""En bra blandning av enkla och medelstarka låtar som passar personens sångförmåga och favoritsånger.""
+}
+```"
+2026-12-29 13:24:32,låtval,person1,2.0,Don't Stop Believin' | Varje gång jag ser dig | I Gotta Feeling,1.2,True,"```json
+{
+  ""latar"": [""Wagon Wheel"", ""I Will Survive""],
+  ""motivering"": ""Båda låtarna har en relativt låg svårighet (2) och passar in i personens smak och sångförmåga.""
+}
+```"
+2026-12-29 13:27:29,låtval,person1,2.0,Don't Stop Believin' | Varje gång jag ser dig | I Gotta Feeling,1.2,True,"```json
+{
+  ""latar"": [""Varje gång jag ser dig"", ""Sweet Dreams""],
+  ""motivering"": ""Båda låtarna har låg svårighet och passar bra in i personens smak.""
+}
+```"
+2026-12-29 13:33:21,låtval,person1,2.0,Don't Stop Believin' | Varje gång jag ser dig | I Gotta Feeling,1.2,True,"```json
+{
+  ""latar"": [""Feliz Navidad"", ""Dancing Queen"", ""Take on Me"", ""Vatten"", ""Eye of the Tiger""],
+  ""motivering"": ""Låtar med låg svårighet och klassiska melodier som passar en person med låg sångförmåga och som gillar en blandning av pop och rock.""
+}
+```"
+2026-12-29 13:37:52,låtval,person2,3.0,Bohemian Rhapsody | Wonderwall | Girls Just Want to Have Fun,0.0,True,"```json
+{
+  ""latar"": [
+    ""Wonderwall"",
+    ""Sweet Caroline"",
+    ""Take on Me"",
+    ""Life is a Highway"",
+    ""Girls Just Want to Have Fun""
+  ],
+  ""motivering"": ""Dessa låtar passar personens smak och sångförmåga, med låtar som är relativt enkla att sjunga och har en bred genrevariation.""
+}
+```"
+2026-12-29 13:38:15,låtval,person2,3.0,Bohemian Rhapsody | Wonderwall | Girls Just Want to Have Fun,0.0,True,"```json
+{
+  ""latar"": [
+    ""Stayin Alive"",
+    ""The Gambler"",
+    ""Girls Just Want to Have Fun"",
+    ""I Will Survive"",
+    ""Creep""
+  ],
+  ""motivering"": ""En bra blandning av klassiska poplåtar och låtar som passar en 3:a på en sångförmågeskala.""
+}
+```"
+2026-12-29 13:38:41,låtval,person2,3.0,Bohemian Rhapsody | Wonderwall | Girls Just Want to Have Fun,0.0,True,"```json
+{
+  ""latar"": [""Wonderwall"", ""Never Gonna Give You Up"", ""Girls Just Want to Have Fun"", ""Take Me Home, Country Roads"", ""Creep""],
+  ""motivering"": ""Dessa låtar har en lämplig svårighet och passar personens smak och sångförmåga.""
+}
+```"
+2026-12-29 13:39:05,låtval,person2,3.0,Bohemian Rhapsody | Wonderwall | Girls Just Want to Have Fun,0.7,True,"```json
+{
+  ""latar"": [
+    ""Wonderwall"",
+    ""YMCA"",
+    ""What's Love Got to Do with It"",
+    ""Take on Me"",
+    ""Girls Just Want to Have Fun""
+  ],
+  ""motivering"": ""Låtar med låg svårighet och en genre som passar personens smak och sångförmåga.""
+}
+```"
+2026-12-29 13:39:28,låtval,person2,3.0,Bohemian Rhapsody | Wonderwall | Girls Just Want to Have Fun,1.2,True,"```json
+{
+  ""latar"": [
+    ""Wonderwall"",
+    ""It's Raining Men"",
+    ""Juní, Juli, Augustí"",
+    ""Creep"",
+    ""Girls Just Want to Have Fun""
+  ],
+  ""motivering"": ""Låtar med låg svårighet och som passar personens smak och tidigare favoritlåtar.""
+}
+```"
+2026-12-29 13:43:57,låtval,person3,5.0,Bohemian Rhapsody | Highway to Hell | Dancing Queen,0.0,True,"```json
+{
+  ""latar"": [
+    ""Stayin' Alive"",
+    ""Sweet Caroline"",
+    ""I Want It That Way"",
+    ""Summer of '69"",
+    ""Girls Just Want to Have Fun""
+  ],
+  ""motivering"": ""Dessa låtar har en bra pop- och rockkänsla som passar personens smak och förmåga.""
+}
+```"
+2026-12-29 13:49:17,låtval,person3,5.0,Bohemian Rhapsody | Highway to Hell | Dancing Queen,0.0,True,"```json
+{
+  ""latar"": [""Hey, Good Lookin'"", ""King Of The Road"", ""Sweet Caroline"", ""Life is a Highway"", ""Wonderwall""],
+  ""motivering"": ""Låtar med låg svårighet och varierande genrer som passar en person med sångförmåga 5, med fokus på populära och lättsamma låtar.""
+}
+```"
+2026-12-29 13:49:31,låtval,person3,5.0,Bohemian Rhapsody | Highway to Hell | Dancing Queen,0.0,True,"```json
+{
+  ""latar"": [
+    ""Dancing Queen"",
+    ""Creep"",
+    ""Take Me Home, Country Roads"",
+    ""It's My Life"",
+    ""Rudolph The Red-Nosed Reindeer""
+  ],
+  ""motivering"": ""Låtar med låg svårighet och som passar personens smak och favoriter.""
+}
+```"
+2026-12-29 13:49:49,låtval,person3,5.0,Bohemian Rhapsody | Highway to Hell | Dancing Queen,0.0,True,"```json
+{
+  ""latar"": [
+    ""Achy Breaky Heart"",
+    ""I Will Survive"",
+    ""Summer Of '69"",
+    ""Wagon Wheel"",
+    ""Creep""
+  ],
+  ""motivering"": ""Baserat på personens sångförmåga (5) och favoritlåtar, väljer jag låtar med låg till medel svårighet och som passar deras smak inom country, pop och rock.""
+}
+```"
+2026-12-29 13:54:39,låtval,person3,5.0,Bohemian Rhapsody | Highway to Hell | Dancing Queen,0.0,False,"```json
+{
+  ""latar"": [""Take on Me"", ""Summer Of '69"", ""I Don't Want to Miss a Thing"", ""Girls Just Want to Have Fun"", ""Sweet Dreams""],
+  ""motivering"": ""Dessa låtar har en lämplig svårighet (1-4) och passar personens smak och sångförmåga.""
+}
+```"
+2026-12-29 13:54:57,låtval,person3,5.0,Bohemian Rhapsody | Highway to Hell | Dancing Queen,0.7,False,"```json
+{
+  ""latar"": [""Take on Me"", ""Summer Of '69"", ""I Don't Want to Miss a Thing"", ""Girls Just Want to Have Fun"", ""Dancing Queen""],
+  ""motivering"": ""Dessa låtar har en lämplig svårighetsgrad och passar personens smak, med fokus på pop och rock-genrer.""
+}
+```"
+2026-12-29 13:55:20,låtval,person3,5.0,Bohemian Rhapsody | Highway to Hell | Dancing Queen,1.2,False,"```json
+{""latar"": [""Summer Of '69"", ""I Don't Want to Miss a Thing"", ""Take on Me"", ""Creep"", ""Girls Just Want to Have Fun""], ""motivering"": ""Låtar med varierande svårigheter som passar en person med 5:ors sångförmåga och som inkluderar pop, rock och lite mer avslappnad stil.""}
+```"
+2026-12-29 13:58:13,låtval,person1,2.0,Don't Stop Believin' | Varje gång jag ser dig | I Gotta Feeling,0.0,False,"```json
+{
+  ""latar"": [""Creep"", ""Eye of the Tiger"", ""Sweet Dreams"", ""Wonderwall"", ""I Will Survive""],
+  ""motivering"": ""Baserat på personens sångförmåga (2) och favoritlåtar, har jag valt låtar med låg till medel svårighet och som passar en bred smak.""
+}
+```"
+2026-12-29 13:58:43,låtval,person1,2.0,Don't Stop Believin' | Varje gång jag ser dig | I Gotta Feeling,0.7,False,"```json
+{
+  ""latar"": [""Creep"", ""Eye of the Tiger"", ""Sweet Dreams"", ""Wonderwall"", ""I Will Survive""],
+  ""motivering"": ""Baserat på personens låtpreferenser och sångförmåga (2/5) har jag valt låtar som är relativt enkla att sjunga och passar in i deras smak.""
+}
+```"
+2026-12-29 13:59:07,låtval,person1,2.0,Don't Stop Believin' | Varje gång jag ser dig | I Gotta Feeling,1.2,False,"```json
+{
+  ""latar"": [""Creep"", ""Eye of the Tiger"", ""Sweet Dreams"", ""Wonderwall"", ""I'm Still Standing""],
+  ""motivering"": ""Dessa låtar har låg svårighet och passar in på en 2:a på en skala, samtidigt som de har ett brett musikaliskt utbud med rock och pop.""
+}
+```"
+2026-12-29 13:59:24,låtval,person1,2.0,Don't Stop Believin' | Varje gång jag ser dig | I Gotta Feeling,2.0,False,"```json
+{""latar"": [""Creep"", ""Eye of the Tiger"", ""Sweet Dreams"", ""Wonderwall"", ""I Will Survive""], ""motivering"": ""Låtar med lägre svårighet och passar en nybörjare inom sång, samt med artist namn personen gillar""}
+```"
+2026-12-29 13:59:35,låtval,person1,2.0,Don't Stop Believin' | Varje gång jag ser dig | I Gotta Feeling,2.0,False,"```json
+{
+  ""latar"": [""Eye of the Tiger"", ""Creep"", ""Sweet Dreams"", ""Wonderwall"", ""I'm Still Standing""],
+  ""motivering"": ""Låtar med låg till medel svårighet, passar väl in i deras smak och kan sjungas bra av en person med sångförmåga 2.""
+}
+```"
+2026-12-29 14:01:40,låtval,person2,2.0,Bohemian Rhapsody | Wonderwall | Girls Just Want to Have Fun,0.0,False,"```json
+{
+  ""latar"": [""Creep"", ""Sweet Dreams"", ""Take on Me"", ""Wonderwall"", ""I'm Still Standing""],
+  ""motivering"": ""Dessa låtar har låg svårighet, passar personens smak och är lämpliga för en sångförmåga på 2.""
+}
+```"
+2026-12-29 14:02:06,låtval,person2,3.0,Bohemian Rhapsody | Wonderwall | Girls Just Want to Have Fun,0.0,False,"```json
+{
+  ""latar"": [""Creep"", ""Summer of '69"", ""Take on Me"", ""I Don't Want to Miss a Thing"", ""Girls Just Want to Have Fun""],
+  ""motivering"": ""Dessa låtar har en lämplig svårighet (1-3) och passar personens smak, med fokus på rock och pop med en relativt enkel sångstil.""
+}
+```"
+2026-12-29 14:02:28,låtval,person2,3.0,Bohemian Rhapsody | Wonderwall | Girls Just Want to Have Fun,0.7,False,"```json
+{
+  ""latar"": [""Creep"", ""Summer Of '69"", ""Take on Me"", ""I Don't Want to Miss a Thing"", ""Girls Just Want to Have Fun""],
+  ""motivering"": ""Låtar med en lägre svårighetsgrad och liknande musikaliska stilar som personens favoritlåtar.""
+}
+```"
+2026-12-29 14:02:51,låtval,person2,3.0,Bohemian Rhapsody | Wonderwall | Girls Just Want to Have Fun,1.2,False,"```json
+{""latar"": [""Creep"", ""Take on Me"", ""Summer Of '69"", ""I Don't Want to Miss a Thing"", ""Girls Just Want to Have Fun""], ""motivering"": ""Låtar med varierande svårighetsgrad, men med en liknande genre och uttryck som personens favoritlåtar och en uppskattad sångförmåga på 3.""}
+```"
+2026-12-29 14:29:05,låtval,Exempel,3.0,Midsommar i rymden | Regnbågens sista kebab,0.0,True,"```json
+{
+  ""latar"": [
+    ""Sweet Caroline"",
+    ""I Will Survive"",
+    ""Take Me Home, Country Roads"",
+    ""It's My Life"",
+    ""Hey, Good Lookin'""
+  ],
+  ""motivering"": ""En blandning av klassiska pop och countrylåtar som passar en sångförmåga på 3, med fokus på välkända och lättsjungna hits.""
+}
+```"
+2026-12-29 14:30:59,låtval,Exempel,3.0,Midsommar i rymden | Regnbågens sista kebab,0.7,True,"```json
+{
+  ""latar"": [
+    ""Hos dig är jag underbar"",
+    ""I'm Still Standing"",
+    ""Take on Me"",
+    ""It's My Life"",
+    ""Sweet Caroline""
+  ],
+  ""motivering"": ""Låtar med lägre svårighetsgrad och med fokus på pop och rock som passar en 3:a på en skala.""
+}
+```"
+2026-12-29 14:31:39,låtval,Exempel,3.0,it's your life | Kärleken är aldrig evig,1.2,True,"```json
+{
+  ""latar"": [
+    ""Creep"",
+    ""What's Love Got to Do with It"",
+    ""I Was Made For Lovin' You"",
+    ""Wonderwall"",
+    ""Kärleken är evig""
+  ],
+  ""motivering"": ""Valda låtar baserat på låg svårighet och en känsla av populära och bekväma hits som passar personens sångförmåga.""
+}
+```"
+2026-12-29 14:32:42,fråga om låt,,,Girls just wanna have fun av Cyndi Lauper,0.0,,"Ja, absolut! ""Girls Just Want to Have Fun"" av Cyndi Lauper är en ikonisk låt från 1983. Här är en beskrivning av hur den låter och hur svår den är att sjunga:
+
+**Hur den låter:**
+
+Låten är en upbeat, pop-driven låt med en tydlig New Wave-influx. Den har en energisk rytm med en stark basgång och en catchy synth-melodi. Cyndi Laupers röst är kraftfull och full av energi, och hon använder en mängd olika fraseringar och uttryck för att förmedla låtens budskap. Låten är känd för sin glada och optimistiska atmosfär, och den är full av liv och rörelse. Den har en tydlig ""groove"" som gör den perfekt att dansa till.
+
+**Hur svår den är att sjunga:**
+
+""Girls Just Want to Have Fun"" är generellt sett en ganska svår låt att sjunga, särskilt för nybörjare. Här är varför:
+
+*   **Röstomfång:** Låten kräver ett relativt stort röstomfång, speciellt i refrängen.
+*   **Frasering:** Cyndi Lauper använder mycket frasering och melism (att sjunga flera noter på en enda stavelse) vilket gör det svårt att fånga hennes stil.
+*   **Dynamik:** Låten har en stor dynamisk spridning, från tysta, intima partier till kraftfulla, utbrott.
+*   **Rytm:** Rytmen är komplex och kräver precision för att fånga den rätta ""grooven"".
+
+**Sammanfattningsvis:** Det är en låt som kräver en del övning och kontroll för att sjunga korrekt och med den rätta energin. Men det är en låt som många tycker är väldigt rolig och givande att sjunga när man väl har lärt sig den!
+
+Vill du att jag ska ge dig några tips på hur du kan öva på låten, eller kanske några exempel på hur Cyndi Lauper sjöng den?"
+2026-12-29 14:33:56,fråga om låt,,,Girls don't wanna have fun av Cyndi Lauper,0.0,,"Ja, absolut! ""Girls Don't Wanna Have Fun"" av Cyndi Lauper är en riktig klassiker från 1983. Här är en beskrivning av låten och hur svår den är att sjunga:
+
+**Hur låten låter:**
+
+Låten är en energisk, pop-driven låt med en tydlig New Wave-influx. Den har en snabb, drivande rytm och är full av kraftfulla, upprepade fraser. Här är några kännetecken:
+
+*   **Tempo:** Snabb och upbeat.
+*   **Instrumentering:** Domineras av synthesizers, ett starkt trumset, ett basgång och Cyndis kraftfulla sång.
+*   **Melodi:** Melodin är lätt att komma ihåg och väldigt catchy.
+*   **Text:** Texten är en satirisk kritik av stereotypa förväntningar på kvinnor, där den uppmanar tjejer att bryta sig loss och ha kul istället för att följa traditionella roller.
+*   **Stämning:** Låten är festlig, rebellisk och full av energi.
+
+**Hur svår den är att sjunga:**
+
+För många är ""Girls Don't Wanna Have Fun"" en ganska utmanande låt att sjunga, särskilt om man inte är van vid att sjunga i samma stil som Cyndi Lauper. Här är varför:
+
+*   **Röststyrka och kraft:** Cyndi Lauper använder en väldigt kraftfull och energisk röst i låten. Det kräver en del röststyrka och kontroll för att få samma effekt.
+*   **Dynamik:** Låten har en stor dynamisk spridning, från tysta, intima partier till stora, utbrott av energi. Att hantera detta kräver precision.
+*   **Frasering:** Cyndis frasering är väldigt specifik och ""påtaglig"". Det är inte bara att sjunga orden, utan att sjunga dem med rätt känsla och timing.
+*   **Vokaliseringar:** Låten innehåller några specifika vokaliseringar (skrik, ""oohs"" och ""aahs"") som kan vara svåra att få till rätt.
+
+**Sammanfattningsvis:** Låten är inte nödvändigtvis svår att *förstå*, men den kräver en viss nivå av röstteknik och förmåga att imitera Cyndis unika stil för att sjunga den på ett bra sätt.
+
+Hoppas det gav dig en bra bild av låten!"
+2026-12-29 14:34:54,fråga om låt,,,Sommartider av Gyllene Tider,0.0,,"Ja, absolut! ""Sommartider"" av Gyllene Tider är en av deras mest älskade och ikoniska låtar. Här är en beskrivning av hur den låter och hur svår den är att sjunga:
+
+**Hur den låter:**
+
+*   **Melodi:** Låten har en väldigt melankolisk och vacker melodi som är både lugn och samtidigt fylld av längtan. Den är byggd kring en repetitiv, men ändå fängslande, gitarrslinga.
+*   **Instrumentering:** Låten är starkt baserad på akustisk gitarr, piano och en subtil trummaskin. Det finns också en tydlig, atmosfärisk synth som ger låten en lite drömsk känsla.
+*   **Jon Lindqvists röst:** Jon Lindqvists röst är central för låtens karaktär. Han sjunger med en sårbarhet och en känsla av nostalgi som verkligen träffar rätt.
+*   **Stämning:** Den totala stämningen är väldigt somrig, men också lite melankolisk och eftertänksam. Den förmedlar känslan av att minnas sommardagar och ungdomsår.
+
+**Hur svår den är att sjunga:**
+
+*   **Melodisk komplexitet:** Melodin är inte direkt svår, men den har en viss ""kropp"" och kräver att man sjunger med precision för att fånga den rätta känslan.
+*   **Jon Lindqvists röst:** Jon Lindqvists röst är känd för sin unika klang och intonation. Det kan vara svårt att kopiera hans röst exakt, särskilt om man inte är van vid att sjunga i hans stil.
+*   **Textens uttal:** Texten innehåller några ord som kan vara svåra att uttala korrekt, särskilt för de som inte är vana vid svensk musik.
+*   **Generellt:** För en nybörjare kan det vara lite utmanande att fånga den känslomässiga intensiteten i låten samtidigt som man håller rätt ton och rytm.
+
+**Sammanfattningsvis:** ""Sommartider"" är en vacker och känslosam låt som kräver lite övning för att sjunga med Jon Lindqvists karaktäristiska stil. Men med lite tålamod och övning kan vem som helst lära sig att sjunga den och uppskatta dess skönhet.
+
+Vill du att jag ska ge dig några tips på hur du kan lära dig sjunga låten, eller kanske svara på några specifika frågor om den?"
+2026-12-29 14:37:03,fråga om låt,,,Feliz Navidad av José Feliciano,0.0,,"Ja, absolut! ""Feliz Navidad"" av José Feliciano är en av de mest älskade och igenkännliga jullåtarna genom tiderna. Här är en beskrivning av låten och hur svår den är att sjunga:
+
+**Hur låten låter:**
+
+*   **Stil:** Låten är en fusion av latinamerikansk musik med en stark gitarrpräsentation. Den har influenser av flamenco och bossa nova.
+*   **Instrumentering:** Den domineras av José Feliciano's gitarr, som spelar en melankolisk och passionerad melodi. Det finns också en basgång, trummor och ibland ett stråkar som ger låten en varm och festlig känsla.
+*   **Melodi:** Melodin är väldigt minnesvärd och känns igen direkt. Den är både sorgsen och hoppfull, vilket passar perfekt till julens tema.
+*   **Sångstil:** Feliciano sjunger med en kraftfull och känslosam röst, ofta med ett lite raspigt ljud som ger låten karaktär.
+
+**Hur svår den är att sjunga:**
+
+""Feliz Navidad"" är generellt sett en **svår** låt att sjunga för de flesta, särskilt om man inte är van vid latinamerikansk musik. Här är varför:
+
+*   **Rytm:** Låten har en komplex och ""gungande"" rytm som är typisk för latinamerikansk musik. Det är inte en enkel 4/4-takt, utan innehåller många ""syncopater"" (betoningar på oväntade ställen).
+*   **Vokalisering:** Låten innehåller många vokala fraser och uttryck som inte finns i svenska texter, vilket kan vara svårt att uttala korrekt och med rätt känsla.
+*   **Melodisk utmaning:** Melodin är inte linjär och kräver en bra kontroll över tonhöjden och en viss musikalisk känsla.
+*   **Röstens uttryck:** För att fånga den känslosamma tonen i låten krävs det en viss röstkontroll och förmåga att uttrycka sig.
+
+**Sammanfattningsvis:** ""Feliz Navidad"" är en fantastisk låt med en unik karaktär, men den kräver en del övning och musikalisk skicklighet för att sjunga den bra. Den är dock en låt som många älskar att försöka sig på, och det är just den utmaningen som gör den så speciell!
+
+Vill du att jag ska ge dig några tips på hur du kan lära dig sjunga låten, eller kanske ge dig en text i svenska?"
+2026-12-29 14:38:14,fråga om låt,,,Bibbi Billan av Gunter Jansson,0.0,,"Ja, absolut! ""Bibbi Billan"" av Gunter Jansson är en klassisk barnvisa som är otroligt populär i Sverige. Här är en beskrivning av låten och hur svår den är att sjunga:
+
+**Hur låten låter:**
+
+""Bibbi Billan"" är en väldigt enkel och repetitiv låt. Den är byggd kring en rytmisk, nästan ""klappande"" melodi. Den har en väldigt barnvänlig och lekfull karaktär. 
+
+*   **Melodi:** Melodin är ganska enkel och går upp och ner i små steg. Den är lätt att komma ihåg och sjunga med.
+*   **Text:** Texten är också väldigt enkel och består av korta fraser som upprepas. Den handlar om en liten fågel, Bibbi Billan, som flyger och gör olika ljud.
+*   **Rytm:** Rytmen är väldigt tydlig och lätt att följa, vilket gör den perfekt för barn att klappa och sjunga med.
+
+**Hur svår den är att sjunga:**
+
+""Bibbi Billan"" är generellt sett **mycket lätt** att sjunga, särskilt för barn. 
+
+*   **Enkel melodi:** Melodin är väldigt enkel och kräver inte någon speciell sångteknik.
+*   **Korta fraser:** Texten är uppdelad i korta fraser som är lätta att memorera och sjunga.
+*   **Lätt att följa:** Rytmen är väldigt tydlig och lätt att följa, vilket gör det enkelt att hålla rätt tempo.
+
+**Dock kan den vara lite utmanande för vuxna som inte är vana vid att sjunga barnvisor.** Det handlar mer om att få rätt rytm och upprepa fraserna korrekt än att ha en komplex sångteknik.
+
+**Sammanfattningsvis:** ""Bibbi Billan"" är en perfekt låt för att introducera barn till sång och musik, och den är väldigt lätt att sjunga med för alla åldrar.
+
+Vill du att jag ska ge dig några tips på hur du kan sjunga låten, eller kanske en textutskrift?"

@@ -1,0 +1,379 @@
+﻿smak,formaga,ordning,svar
+pop,1,1,"```json
+{
+  ""latar"": [""Dancing Queen"", ""Take on Me"", ""Girls Just Want to Have Fun"", ""Wonderwall"", ""Hey, Good Lookin'""],
+  ""motivering"": ""Låtar med låg svårighet och som passar personens smak och sångförmåga.""
+}
+```"
+pop,1,2,"```json
+{
+  ""latar"": [""Let It Snow! Let It Snow! Let It Snow!"", ""Hey, Good Lookin'"", ""I Was Made For Lovin' You"", ""Take on Me"", ""Girls Just Want to Have Fun""],
+  ""motivering"": ""Låtar med låg svårighet och som passar personens smak och favoriter.""
+}
+```"
+pop,1,3,"```json
+{
+  ""latar"": [""Växeln hallå"", ""Take on Me"", ""Girls Just Want to Have Fun"", ""Rockin' Around The Christmas Tree"", ""Hey, Good Lookin'""],
+  ""motivering"": ""Låtar med låg svårighet och passande genre för en nybörjare med gillar för pop och klassiska hits.""
+}
+```"
+pop,1,4,"```json
+{
+  ""latar"": [""Wonderwall"", ""I Will Survive"", ""Sweet Dreams"", ""Take on Me"", ""Achy Breaky Heart""],
+  ""motivering"": ""Låtar med låg svårighet som passar en nybörjare och har liknande musikaliska stilar som personens favoriter.""
+}
+```"
+pop,1,5,"```json
+{
+  ""latar"": [""Dancing Queen"", ""Wonderwall"", ""Let It Snow! Let It Snow! Let It Snow!"", ""I Was Made For Lovin' You"", ""Bad Moon Rising""],
+  ""motivering"": ""Låtar med låg svårighet och bekanta melodier som passar en nybörjare med en smak för pop, rock och country.""
+}
+```"
+pop,1,6,"```json
+{
+  ""latar"": [""Dancing Queen"", ""Take on Me"", ""What's Love Got to Do with It"", ""Juni, Juli, Augusti"", ""I Was Made For Lovin' You""],
+  ""motivering"": ""Låtar med låg svårighet och som passar personens smak och favoriter.""
+}
+```"
+pop,1,7,"```json
+{
+  ""latar"": [""I Was Made For Lovin' You"", ""Dancing Queen"", ""Take on Me"", ""I Don't Want to Miss a Thing"", ""Sweet Caroline""],
+  ""motivering"": ""Baserat på personens smak och låtnivåer, dessa låtar är lätta att sjunga och passar deras preferenser.""
+}
+```"
+pop,1,8,"```json
+{
+  ""latar"": [
+    ""Rudolph The Red-Nosed Reindeer"",
+    ""Sweet Dreams"",
+    ""Hey, Good Lookin'"",
+    ""What's Love Got to Do with It"",
+    ""Eye of the Tiger""
+  ],
+  ""motivering"": ""Låtar med låg svårighet och bekanta melodier som passar en nybörjare.""
+}
+```"
+pop,1,9,"```json
+{
+  ""latar"": [
+    ""Växeln hallå"",
+    ""Hey, Good Lookin'"",
+    ""I'm Still Standing"",
+    ""Santa Claus Is Comin' To Town"",
+    ""Take on Me""
+  ],
+  ""motivering"": ""Låtar med låg svårighet och passande genre för en nybörjare med gillar för klassiska hits och pop.""
+}
+```"
+pop,1,10,"```json
+{
+  ""latar"": [
+    ""Rudolph The Red-Nosed Reindeer"",
+    ""I Will Survive"",
+    ""Take on Me"",
+    ""Dancing Queen"",
+    ""Sweet Dreams""
+  ],
+  ""motivering"": ""Låtar med låg svårighet och som passar personens smak och sångförmåga.""
+}
+```"
+pop,5,1,"```json
+{
+  ""latar"": [""Dancing Queen"", ""Take on Me"", ""Girls Just Want to Have Fun"", ""Wonderwall"", ""Sweet Dreams""],
+  ""motivering"": ""Dessa låtar passar personens smak och sångförmåga, med låg till medel svårighet.""
+}
+```"
+pop,5,2,"```json
+{
+  ""latar"": [""Dancing Queen"", ""Take on Me"", ""Girls Just Want to Have Fun"", ""I'm Still Standing"", ""Sweet Caroline""],
+  ""motivering"": ""Dessa låtar passar personens smak och sångförmåga, med en blandning av pop och klassiska hits som är lätta att sjunga med i.""
+}
+```"
+pop,5,3,"```json
+{
+  ""latar"": [""Dancing Queen"", ""Take on Me"", ""Girls Just Want to Have Fun"", ""Summer Of '69"", ""Sweet Caroline""],
+  ""motivering"": ""Dessa låtar passar personens smak och sångförmåga, med låtar som är populära och relativt enkla att sjunga.""
+}
+```"
+pop,5,4,"```json
+{
+  ""latar"": [
+    ""Wonderwall"",
+    ""I Will Survive"",
+    ""Sweet Dreams"",
+    ""Take on Me"",
+    ""Dancing Queen""
+  ],
+  ""motivering"": ""Låtar med låg svårighet och som passar personens smak och sångförmåga.""
+}
+```"
+pop,5,5,"```json
+{
+  ""latar"": [""Dancing Queen"", ""Take on Me"", ""Girls Just Want to Have Fun"", ""Man! I Feel Like A Woman!"", ""Wonderwall""],
+  ""motivering"": ""Låtar med en glad och energisk ton som passar personens smak och sångförmåga.""
+}
+```"
+pop,5,6,"```json
+{
+  ""latar"": [""Take on Me"", ""Girls Just Want to Have Fun"", ""What's Love Got to Do with It"", ""King Of The Road"", ""Have You Ever Seen The Rain""],
+  ""motivering"": ""Baserat på personens smak och sångförmåga (5) har dessa låtar ett brett utbud av genrer och svårighetsgrader som passar bra.""
+}
+```"
+pop,5,7,"```json
+{
+  ""latar"": [""I Was Made For Lovin' You"", ""Take on Me"", ""Girls Just Want to Have Fun"", ""I Don't Want to Miss a Thing"", ""Creep""],
+  ""motivering"": ""Baserat på personens smak och sångförmåga (5) väljer jag låtar som är populära, relativt enkla att sjunga och passar in i deras favoritgenre.""
+}
+```"
+pop,5,8,"```json
+{
+  ""latar"": [
+    ""Sweet Dreams"",
+    ""Take on Me"",
+    ""Girls Just Want to Have Fun"",
+    ""Man! I Feel Like A Woman!"",
+    ""Stayin Alive""
+  ],
+  ""motivering"": ""Låtar med en glad och energisk karaktär som passar personens smak och sångförmåga.""
+}
+```"
+pop,5,9,"```json
+{
+  ""latar"": [""Take on Me"", ""I'm Still Standing"", ""It's Raining Men"", ""Stayin Alive"", ""Girls Just Want to Have Fun""],
+  ""motivering"": ""Dessa låtar har en bra balans mellan pop, rock och lite country, med låg till medel svårighet och passar en sångare på nivå 5.""
+}
+```"
+pop,5,10,"```json
+{
+  ""latar"": [""I Will Survive"", ""Take on Me"", ""Sweet Dreams"", ""Walking on Sunshine"", ""Never Gonna Give You Up""],
+  ""motivering"": ""Baserat på personens sångförmåga (5) och favoritlåtar, väljer jag låtar med varierande svårighetsgrad och genrer som passar deras smak och förmåga.""
+}
+```"
+rock,1,1,"```json
+{
+  ""latar"": [
+    ""Wonderwall"",
+    ""Wagon Wheel"",
+    ""Hey, Good Lookin'"",
+    ""Sweet Dreams"",
+    ""Rudolph The Red-Nosed Reindeer""
+  ],
+  ""motivering"": ""En bra blandning av låtar med låg svårighet som passar en nybörjare och har element av country, pop och klassiska hits.""
+}
+```"
+rock,1,2,"```json
+{
+  ""latar"": [""Let It Snow! Let It Snow! Let It Snow!"", ""Hey, Good Lookin'"", ""I Was Made For Lovin' You"", ""Creep"", ""Wonderwall""],
+  ""motivering"": ""Låtar med låg svårighet och bekanta melodier som passar en nybörjare.""
+}
+```"
+rock,1,3,"```json
+{
+  ""latar"": [""Hey, Good Lookin'"", ""Vatten"", ""Rockin' Around The Christmas Tree"", ""I Will Survive"", ""Take Me Home, Country Roads""],
+  ""motivering"": ""Baserat på personens låtpreferenser och sångförmåga (1), har jag valt låtar som är relativt enkla att sjunga, har en blandning av genrer och är populära.""
+}
+```"
+rock,1,4,"```json
+{
+  ""latar"": [
+    ""Wonderwall"",
+    ""I Will Survive"",
+    ""Sweet Dreams"",
+    ""Achy Breaky Heart"",
+    ""Dancing Queen""
+  ],
+  ""motivering"": ""Låtar med låg svårighet och bekanta melodier som passar en nybörjare.""
+}
+```"
+rock,1,5,"```json
+{
+  ""latar"": [
+    ""Wonderwall"",
+    ""Let It Snow! Let It Snow! Let It Snow!"",
+    ""Dancing Queen"",
+    ""I Will Survive"",
+    ""Bad Moon Rising""
+  ],
+  ""motivering"": ""Låtar med låg svårighet och populära genrer som passar en nybörjare.""
+}
+```"
+rock,1,6,"```json
+{
+  ""latar"": [
+    ""Never Gonna Give You Up"",
+    ""What's Love Got to Do with It"",
+    ""King Of The Road"",
+    ""I Was Made For Lovin' You"",
+    ""Take Me Home, Country Roads""
+  ],
+  ""motivering"": ""Låtar med låg svårighet och bekanta melodier som passar en nybörjare med en smak för country och pop.""
+}
+```"
+rock,1,7,"```json
+{
+  ""latar"": [
+    ""I Was Made For Lovin' You"",
+    ""Dancing Queen"",
+    ""Creep"",
+    ""I Don't Want to Miss a Thing"",
+    ""Wonderwall""
+  ],
+  ""motivering"": ""Låtar med låg svårighet och bekanta melodier som passar en nybörjare.""
+}
+```"
+rock,1,8,"```json
+{
+  ""latar"": [
+    ""Highway to Hell"",
+    ""Born To Be Wild"",
+    ""Sweet Dreams"",
+    ""Hey, Good Lookin'"",
+    ""Take Me Home, Country Roads""
+  ],
+  ""motivering"": ""Baserat på personens favoritlåtar och låg svårighetsgrad, väljer jag klassiska rock och country-låtar som passar deras smak och förmåga.""
+}
+```"
+rock,1,9,"```json
+{
+  ""latar"": [
+    ""Växeln hallå"",
+    ""Take Me Home, Country Roads"",
+    ""I'm Still Standing"",
+    ""Hey, Good Lookin'"",
+    ""Santa Claus Is Comin' To Town""
+  ],
+  ""motivering"": ""Låtar med låg svårighet och passande genre för en nybörjare med smak för country och klassiska hits.""
+}
+```"
+rock,1,10,"```json
+{
+  ""latar"": [
+    ""Rudolph The Red-Nosed Reindeer"",
+    ""I Will Survive"",
+    ""Eye of the Tiger"",
+    ""Take on Me"",
+    ""Dancing Queen""
+  ],
+  ""motivering"": ""Låtar med låg svårighet och populära genrer som passar en nybörjare.""
+}
+```"
+rock,5,1,"```json
+{
+  ""latar"": [
+    ""Livin' On A Prayer"",
+    ""Born To Be Wild"",
+    ""Sweet Dreams"",
+    ""Wonderwall"",
+    ""It's My Life""
+  ],
+  ""motivering"": ""Dessa låtar passar personens smak för rock och pop, och har en lämplig svårighetsgrad för en sångare på nivå 5.""
+}
+```"
+rock,5,2,"```json
+{
+  ""latar"": [
+    ""Highway to Hell"",
+    ""Livin' On A Prayer"",
+    ""Born To Be Wild"",
+    ""I'm Still Standing"",
+    ""Sweet Caroline""
+  ],
+  ""motivering"": ""Baserat på personens favoritlåtar och en svårighetsgrad på 5, väljer jag låtar som passar deras smak och förmåga att sjunga.""
+}
+```"
+rock,5,3,"```json
+{
+  ""latar"": [
+    ""Summer Of '69"",
+    ""Born To Be Wild"",
+    ""Take on Me"",
+    ""Eye of the Tiger"",
+    ""Sweet Caroline""
+  ],
+  ""motivering"": ""Dessa låtar passar personens rock- och pop-preferenser och har en lämplig svårighetsgrad för en sångare på nivå 3.""
+}
+```"
+rock,5,4,"```json
+{
+  ""latar"": [
+    ""Wonderwall"",
+    ""I Will Survive"",
+    ""Sweet Dreams"",
+    ""Take on Me"",
+    ""Dancing Queen""
+  ],
+  ""motivering"": ""Låtar med låg svårighet och populära genrer som passar en person med sångförmåga 5 och med favoritlåtar som rock och pop.""
+}
+```"
+rock,5,5,"```json
+{
+  ""latar"": [
+    ""Wonderwall"",
+    ""Let It Snow! Let It Snow! Let It Snow!"",
+    ""Man! I Feel Like A Woman!"",
+    ""I Don't Want to Miss a Thing"",
+    ""Dancing Queen""
+  ],
+  ""motivering"": ""Låtar med låg svårighet och populära genrer som passar en person med sångförmåga 5, med fokus på country och pop.""
+}
+```"
+rock,5,6,"```json
+{
+  ""latar"": [
+    ""Never Gonna Give You Up"",
+    ""Take on Me"",
+    ""Feel Good Inc."",
+    ""Summer Of '69"",
+    ""Born To Be Wild""
+  ],
+  ""motivering"": ""Baserat på personens smak för rock och pop, samt en relativt enkel sångförmåga (5), väljer jag dessa låtar som passar bra.""
+}
+```"
+rock,5,7,"```json
+{
+  ""latar"": [
+    ""Born To Be Wild"",
+    ""Highway to Hell"",
+    ""I Will Survive"",
+    ""Creep"",
+    ""Take on Me""
+  ],
+  ""motivering"": ""Baserat på personens smak för rock och pop, samt deras sångförmåga på 5, väljer jag låtar som är relativt enkla att sjunga och passar deras musikaliska preferenser.""
+}
+```"
+rock,5,8,"```json
+{
+  ""latar"": [
+    ""Born To Be Wild"",
+    ""Highway to Hell"",
+    ""Sweet Dreams"",
+    ""Take Me Home, Country Roads"",
+    ""I Don't Want to Miss a Thing""
+  ],
+  ""motivering"": ""Valda låtar baserat på personens favoritlåtar och en lämplig svårighetsgrad för en sångare på nivå 5.""
+}
+```"
+rock,5,9,"```json
+{
+  ""latar"": [
+    ""Take Me Home, Country Roads"",
+    ""I'm Still Standing"",
+    ""Stayin' Alive"",
+    ""Born To Be Wild"",
+    ""Sweet Caroline""
+  ],
+  ""motivering"": ""Låtar med varierande svårigheter och genrer som passar en med sångförmåga 5 och favoritlåtar som inkluderar rock, country och pop.""
+}
+```"
+rock,5,10,"```json
+{
+  ""latar"": [
+    ""I Will Survive"",
+    ""Sweet Dreams"",
+    ""Take on Me"",
+    ""Livin' la Vida Loca"",
+    ""Don't Stop Believin'""
+  ],
+  ""motivering"": ""Låtar med varierande svårighetsgrad och populära genrer som passar en person med medelhög sångförmåga och gillar pop, rock och lite latinamerikansk musik.""
+}
+```"

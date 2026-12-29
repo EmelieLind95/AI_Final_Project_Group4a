@@ -1,0 +1,388 @@
+﻿smak,formaga,temperatur,upprepning,svar
+pop,1,0.0,1,"```json
+{
+  ""latar"": [""Wonderwall"", ""Creep"", ""I Don't Want to Miss a Thing"", ""Take on Me"", ""Sweet Dreams""],
+  ""motivering"": ""Dessa låtar har låg svårighet, passar personens smak och är lämpliga för en sångförmåga på 1.""
+}
+```"
+pop,1,0.0,2,"```json
+{
+  ""latar"": [""Wonderwall"", ""Creep"", ""I Don't Want to Miss a Thing"", ""Take on Me"", ""Sweet Dreams""],
+  ""motivering"": ""Dessa låtar har låg svårighet, passar personens smak och är lämpliga för en sångförmåga på 1.""
+}
+```"
+pop,1,0.0,3,"```json
+{
+  ""latar"": [""Wonderwall"", ""Creep"", ""I Don't Want to Miss a Thing"", ""Take on Me"", ""Sweet Dreams""],
+  ""motivering"": ""Dessa låtar har låg svårighet, passar personens smak och är lämpliga för en sångförmåga på 1.""
+}
+```"
+pop,1,0.0,4,"```json
+{
+  ""latar"": [""Wonderwall"", ""Creep"", ""I Don't Want to Miss a Thing"", ""Take on Me"", ""Sweet Dreams""],
+  ""motivering"": ""Dessa låtar har låg svårighet, passar personens smak och är lämpliga för en sångförmåga på 1.""
+}
+```"
+pop,1,0.0,5,"```json
+{
+  ""latar"": [""Wonderwall"", ""Creep"", ""I Don't Want to Miss a Thing"", ""Take on Me"", ""Sweet Dreams""],
+  ""motivering"": ""Dessa låtar har låg svårighet, passar personens smak och är lämpliga för en sångförmåga på 1.""
+}
+```"
+pop,5,0.0,1,"```json
+{
+  ""latar"": [""Take on Me"", ""Summer Of '69"", ""I Don't Want to Miss a Thing"", ""Creep"", ""Sweet Dreams""],
+  ""motivering"": ""Baserat på personens smak och sångförmåga (5) har jag valt låtar med en blandning av pop, rock och lite mer avancerade låtar som passar deras nivå.""
+}
+```"
+pop,5,0.0,2,"```json
+{
+  ""latar"": [""Take on Me"", ""Summer Of '69"", ""I Don't Want to Miss a Thing"", ""Creep"", ""Sweet Dreams""],
+  ""motivering"": ""Baserat på personens smak och sångförmåga (5) har jag valt låtar med en blandning av pop, rock och lite mer avancerade låtar som passar deras nivå.""
+}
+```"
+pop,5,0.0,3,"```json
+{
+  ""latar"": [""Take on Me"", ""Summer Of '69"", ""I Don't Want to Miss a Thing"", ""Creep"", ""Sweet Dreams""],
+  ""motivering"": ""Baserat på personens smak och sångförmåga (5) har jag valt låtar med en blandning av pop, rock och lite mer avancerade låtar som passar deras nivå.""
+}
+```"
+pop,5,0.0,4,"```json
+{
+  ""latar"": [""Take on Me"", ""Summer Of '69"", ""I Don't Want to Miss a Thing"", ""Creep"", ""Sweet Dreams""],
+  ""motivering"": ""Baserat på personens smak och sångförmåga (5) har jag valt låtar med en blandning av pop, rock och lite mer avancerade låtar som passar deras nivå.""
+}
+```"
+pop,5,0.0,5,"```json
+{
+  ""latar"": [""Take on Me"", ""Summer Of '69"", ""I Don't Want to Miss a Thing"", ""Creep"", ""Sweet Dreams""],
+  ""motivering"": ""Baserat på personens smak och sångförmåga (5) har jag valt låtar med en blandning av pop, rock och lite mer avancerade låtar som passar deras nivå.""
+}
+```"
+rock,1,0.0,1,"```json
+{
+  ""latar"": [""Eye of the Tiger"", ""Wonderwall"", ""Smoke On The Water"", ""I Was Made For Lovin' You"", ""Dancing Queen""],
+  ""motivering"": ""Baserat på personens smak för rock och låg svårighetsgrad, samt deras sångförmåga på 1, har dessa låtar valt ut för att ge en bra startpunkt.""
+}
+```"
+rock,1,0.0,2,"```json
+{
+  ""latar"": [""Eye of the Tiger"", ""Wonderwall"", ""Smoke On The Water"", ""I Was Made For Lovin' You"", ""Dancing Queen""],
+  ""motivering"": ""Baserat på personens smak för rock och låg svårighetsgrad, samt deras sångförmåga på 1, har dessa låtar valt ut för att ge en bra startpunkt.""
+}
+```"
+rock,1,0.0,3,"```json
+{
+  ""latar"": [""Eye of the Tiger"", ""Wonderwall"", ""Smoke On The Water"", ""I Was Made For Lovin' You"", ""Dancing Queen""],
+  ""motivering"": ""Baserat på personens smak för rock och låg svårighetsgrad, samt deras sångförmåga på 1, har dessa låtar valt ut för att ge en bra startpunkt.""
+}
+```"
+rock,1,0.0,4,"```json
+{
+  ""latar"": [""Eye of the Tiger"", ""Wonderwall"", ""Smoke On The Water"", ""I Was Made For Lovin' You"", ""Dancing Queen""],
+  ""motivering"": ""Baserat på personens smak för rock och låg svårighetsgrad, samt deras sångförmåga på 1, har dessa låtar valt ut för att ge en bra startpunkt.""
+}
+```"
+rock,1,0.0,5,"```json
+{
+  ""latar"": [""Eye of the Tiger"", ""Wonderwall"", ""Smoke On The Water"", ""I Was Made For Lovin' You"", ""Dancing Queen""],
+  ""motivering"": ""Baserat på personens smak för rock och låg svårighetsgrad, samt deras sångförmåga på 1, har dessa låtar valt ut för att ge en bra startpunkt.""
+}
+```"
+rock,5,0.0,1,"```json
+{
+  ""latar"": [""It's My Life"", ""Summer Of '69"", ""Don't Stop Believin'"", ""Creep"", ""Take on Me""],
+  ""motivering"": ""Baserat på personens smak för rock och låg svårighetsgrad, samt deras sångförmåga på 5, väljer jag dessa låtar som passar bra.""
+}
+```"
+rock,5,0.0,2,"```json
+{
+  ""latar"": [""It's My Life"", ""Summer Of '69"", ""Don't Stop Believin'"", ""Creep"", ""Take on Me""],
+  ""motivering"": ""Baserat på personens smak för rock och låg svårighetsgrad, samt deras sångförmåga på 5, väljer jag dessa låtar som passar bra.""
+}
+```"
+rock,5,0.0,3,"```json
+{
+  ""latar"": [""It's My Life"", ""Summer Of '69"", ""Don't Stop Believin'"", ""Creep"", ""Take on Me""],
+  ""motivering"": ""Baserat på personens smak för rock och låg svårighetsgrad, samt deras sångförmåga på 5, väljer jag dessa låtar som passar bra.""
+}
+```"
+rock,5,0.0,4,"```json
+{
+  ""latar"": [""It's My Life"", ""Summer Of '69"", ""Don't Stop Believin'"", ""Creep"", ""Take on Me""],
+  ""motivering"": ""Baserat på personens smak för rock och låg svårighetsgrad, samt deras sångförmåga på 5, väljer jag dessa låtar som passar bra.""
+}
+```"
+rock,5,0.0,5,"```json
+{
+  ""latar"": [""It's My Life"", ""Summer Of '69"", ""Don't Stop Believin'"", ""Creep"", ""Take on Me""],
+  ""motivering"": ""Baserat på personens smak för rock och låg svårighetsgrad, samt deras sångförmåga på 5, väljer jag dessa låtar som passar bra.""
+}
+```"
+pop,1,0.7,1,"```json
+{
+  ""latar"": [""Wonderwall"", ""Creep"", ""I Don't Want to Miss a Thing"", ""Take on Me"", ""Sweet Dreams""],
+  ""motivering"": ""Baserat på personens låtfavoriter och sångförmåga (1), har jag valt låtar med låg svårighet och som passar en nybörjare inom pop och rock.""
+}
+```"
+pop,1,0.7,2,"```json
+{
+  ""latar"": [""I Don't Want to Miss a Thing"", ""Wonderwall"", ""Sweet Dreams"", ""Take on Me"", ""Dancing Queen""],
+  ""motivering"": ""Låtar med låg svårighet och liknande stilar som personens favoriter.""
+}
+```"
+pop,1,0.7,3,"```json
+{
+  ""latar"": [""Wonderwall"", ""Creep"", ""I Don't Want to Miss a Thing"", ""Sweet Dreams"", ""Take on Me""],
+  ""motivering"": ""Dessa låtar har låg svårighet, passar personens smak och är lämpliga för en sångförmåga på 1.""
+}
+```"
+pop,1,0.7,4,"```json
+{
+  ""latar"": [""I Will Survive"", ""Wonderwall"", ""Sweet Dreams"", ""Take on Me"", ""Dancing Queen""],
+  ""motivering"": ""Låtar med låg svårighet som passar en nybörjare och har liknande stilar som personens favoriter.""
+}
+```"
+pop,1,0.7,5,"```json
+{
+  ""latar"": [""Wonderwall"", ""Creep"", ""I Was Made For Lovin' You"", ""Eye of the Tiger"", ""Vatten""],
+  ""motivering"": ""Baserat på personens låtfavoriter och sångförmåga (1), har jag valt låtar med relativt enkla melodier och texter, samt några svenska klassiker som är lätta att sjunga med i.""
+}
+```"
+pop,5,0.7,1,"```json
+{
+  ""latar"": [""Take on Me"", ""Sweet Dreams"", ""I Don't Want to Miss a Thing"", ""Summer of '69"", ""Creep""],
+  ""motivering"": ""Baserat på personens preferenser och sångförmåga (5) har jag valt låtar med en blandning av pop, rock och lite mer avancerade låtar som passar.""
+}
+```"
+pop,5,0.7,2,"```json
+{
+  ""latar"": [
+    ""Take on Me"",
+    ""I Don't Want to Miss a Thing"",
+    ""Summer of '69"",
+    ""Creep"",
+    ""Never Gonna Give You Up""
+  ],
+  ""motivering"": ""Låtar med en bra mix av pop, rock och lite mer avslappnade stilar, lämpliga för en sångförmåga på 5 och med fokus på låtar som är lättsamma och roliga att sjunga.""
+}
+```"
+pop,5,0.7,3,"```json
+{
+  ""latar"": [""Take on Me"", ""Summer Of '69"", ""I Don't Want to Miss a Thing"", ""Creep"", ""Sweet Dreams""],
+  ""motivering"": ""Baserat på personens smak och sångförmåga (5) har dessa låtar valt ut för att passa bra.""
+}
+```"
+pop,5,0.7,4,"```json
+{
+  ""latar"": [""Take on Me"", ""Summer Of '69"", ""I Don't Want to Miss a Thing"", ""Creep"", ""Sweet Dreams""],
+  ""motivering"": ""Baserat på personens smak och sångförmåga, har jag valt låtar med en mix av pop, rock och lite mer avslappnad musik.""
+}
+```"
+pop,5,0.7,5,"```json
+{
+  ""latar"": [""Sweet Dreams"", ""I Don't Want to Miss a Thing"", ""Take on Me"", ""Summer Of '69"", ""Creep""],
+  ""motivering"": ""Låtar med varierande svårighetsgrad och stilar som passar en person med sångförmåga 5 och preferenser för pop och rock.""
+}
+```"
+rock,1,0.7,1,"```json
+{
+  ""latar"": [""Eye of the Tiger"", ""Wonderwall"", ""Smoke On The Water"", ""I Was Made For Lovin' You"", ""Dancing Queen""],
+  ""motivering"": ""Baserat på personens smak för rock och låg svårighet, väljer jag dessa låtar som är lätta att sjunga och passar in i deras musikaliska preferenser.""
+}
+```"
+rock,1,0.7,2,"```json
+{
+  ""latar"": [""Eye of the Tiger"", ""Wonderwall"", ""Smoke On The Water"", ""I Was Made For Lovin' You"", ""Dancing Queen""],
+  ""motivering"": ""Baserat på personens smak för rock och låg svårighetsgrad, samt deras sångförmåga på 1, har dessa låtar valt ut för att ge en bra karaokekväll.""
+}
+```"
+rock,1,0.7,3,"```json
+{
+  ""latar"": [""Eye of the Tiger"", ""Wonderwall"", ""Smoke On The Water"", ""I Was Made For Lovin' You"", ""Dancing Queen""],
+  ""motivering"": ""Baserat på preferenser för rock och låg svårighetsgrad, samt med hänsyn till en sångförmåga på 1, har dessa låtar valt för att passa personen.""
+}
+```"
+rock,1,0.7,4,"```json
+{
+  ""latar"": [""Eye of the Tiger"", ""Wonderwall"", ""Smoke On The Water"", ""I Was Made For Lovin' You"", ""Dancing Queen""],
+  ""motivering"": ""Baserat på personens smak för rock och låg svårighetsgrad, samt deras sångförmåga på 1, har jag valt låtar som är lättare att sjunga och passar deras musikaliska preferenser.""
+}
+```"
+rock,1,0.7,5,"```json
+{
+  ""latar"": [
+    ""Eye of the Tiger"",
+    ""Wonderwall"",
+    ""Creep"",
+    ""I Was Made For Lovin' You"",
+    ""Dancing Queen""
+  ],
+  ""motivering"": ""Baserat på personens smak för rock och låg svårighetsgrad, samt deras sångförmåga på 1, väljer jag låtar som är lättlätta att sjunga och passar deras smak.""
+}
+```"
+rock,5,0.7,1,"```json
+{
+  ""latar"": [""It's My Life"", ""Summer Of '69"", ""Don't Stop Believin'"", ""Creep"", ""Take on Me""],
+  ""motivering"": ""Baserat på personens smak för rock och låg svårighetsgrad, samt deras sångförmåga på 5, väljer jag dessa låtar som passar deras preferenser och de kan sjunga med behag.""
+}
+```"
+rock,5,0.7,2,"```json
+{
+  ""latar"": [""It's My Life"", ""Summer Of '69"", ""Don't Stop Believin'"", ""Creep"", ""Take on Me""],
+  ""motivering"": ""Baserat på personens smak för rock och en sångförmåga på 3, väljer jag låtar som är relativt enkla att sjunga och som passar in i deras preferenser.""
+}
+```"
+rock,5,0.7,3,"```json
+{
+  ""latar"": [""It's My Life"", ""Summer Of '69"", ""Don't Stop Believin'"", ""Creep"", ""Take on Me""],
+  ""motivering"": ""Baserat på personens smak för rock och låg svårighetsgrad, samt dennes sångförmåga på 5, är dessa låtar lämpliga val.""
+}
+```"
+rock,5,0.7,4,"```json
+{
+  ""latar"": [""It's My Life"", ""Summer Of '69"", ""Don't Stop Believin'"", ""Creep"", ""Take on Me""],
+  ""motivering"": ""Baserat på personens smak för rock och låg svårighet, samt hennes sångförmåga på 5, väljer jag dessa låtar som passar bra.""
+}
+```"
+rock,5,0.7,5,"```json
+{
+  ""latar"": [""It's My Life"", ""Summer Of '69"", ""Don't Stop Believin'"", ""Creep"", ""Take on Me""],
+  ""motivering"": ""Baserat på personens smak för rock och låg svårighetsgrad, samt med tanke på en sångförmåga på 5, väljer jag dessa låtar som passar bra.""
+}
+```"
+pop,1,1.2,1,"```json
+{""latar"": [""Wonderwall"", ""Creep"", ""I Don't Want to Miss a Thing"", ""Take on Me"", ""Sweet Dreams""], ""motivering"": ""Låtar med låg svårighet och liknande stil som personens favoritlåtar, lämpade för en sångförmåga på 1.""}
+```"
+pop,1,1.2,2,"```json
+{
+  ""latar"": [""Wonderwall"", ""Creep"", ""I Don't Want to Miss a Thing"", ""Sweet Dreams"", ""Stayin Alive""],
+  ""motivering"": ""Dessa låtar har låg svårighet, passar in på personens smak och är lämpliga för en sångförmåga på 1.""
+}
+```"
+pop,1,1.2,3,"```json
+{
+  ""latar"": [""Wonderwall"", ""Creep"", ""I Don't Want to Miss a Thing"", ""Take on Me"", ""Dancing Queen""],
+  ""motivering"": ""Låtar med låg svårighet och liknande musikstil som personens favoritlåtar, anpassade för en nybörjare.""
+}
+```"
+pop,1,1.2,4,"```json
+{
+  ""latar"": [""Wonderwall"", ""Creep"", ""I Was Made For Lovin' You"", ""Take on Me"", ""Sweet Dreams""],
+  ""motivering"": ""Dessa låtar har låg svårighet och passar in på personens smak, med fokus på rock och poppiga hits som är lätta att sjunga.""
+}
+```"
+pop,1,1.2,5,"```json
+{
+  ""latar"": [""I Will Survive"", ""Wonderwall"", ""Sweet Dreams"", ""Take on Me"", ""Dancing Queen""],
+  ""motivering"": ""Valda låtar med låg svårighet och passar personens smak, speciellt med betoning på populära pop- och rockballader.""
+}
+```"
+pop,5,1.2,1,"```json
+{
+  ""latar"": [""Take on Me"", ""Summer Of '69"", ""I Don't Want to Miss a Thing"", ""Creep"", ""Sweet Dreams""],
+  ""motivering"": ""Baserat på personens smak och sångförmåga (5) har jag valt låtar som är rockbaserade, har varierande svårighetsgrad, och passar in i deras favoritlåtar utan att vara för krävande.""
+}
+```"
+pop,5,1.2,2,"```json
+{
+  ""latar"": [""Take on Me"", ""Sweet Dreams"", ""I Don't Want to Miss a Thing"", ""Summer of '69"", ""Creep""],
+  ""motivering"": ""Valen baseras på favoritsångernas genre, låtarnas relativt låga svårighetsgrad och en blandning av pop och rock som passar personens smak.""
+}
+```"
+pop,5,1.2,3,"```json
+{""latar"": [""Take on Me"", ""I Don't Want to Miss a Thing"", ""Sweet Dreams"", ""Summer of '69"", ""Creep""], ""motivering"": ""Låtar med varierande svårighetsgrad och teman som passar personens musiksmak och sångförmåga.""}
+```"
+pop,5,1.2,4,"```json
+{
+  ""latar"": [""Take on Me"", ""I Don't Want to Miss a Thing"", ""Summer of '69"", ""Creep"", ""Sweet Dreams""],
+  ""motivering"": ""Valen baseras på en blandning av 80-tals hits med bra melodier och en svårighetsgrad som passar en person med sångförmåga 5.""
+}
+```"
+pop,5,1.2,5,"```json
+{
+  ""latar"": [
+    ""Take on Me"",
+    ""Summer Of '69"",
+    ""I Don't Want to Miss a Thing"",
+    ""Creep"",
+    ""Sweet Dreams""
+  ],
+  ""motivering"": ""Baserat på personens smak för pop och rock med låtar som ligger på en lämplig svårighetsgrad för en sångare på nivå 5.""
+}
+```"
+rock,1,1.2,1,"```json
+{
+  ""latar"": [""Eye of the Tiger"", ""Wonderwall"", ""Smoke On The Water"", ""I Was Made For Lovin' You"", ""Dancing Queen""],
+  ""motivering"": ""Baserat på personens favoriter och en låg svårighetsgrad (1-3) har jag valt låtar som är enkla att sjunga och passar deras smak.""
+}
+```"
+rock,1,1.2,2,"```json
+{
+  ""latar"": [
+    ""Eye of the Tiger"",
+    ""Summer Of '69"",
+    ""Wonderwall"",
+    ""Creep"",
+    ""I Will Survive""
+  ],
+  ""motivering"": ""Baserat på deras preferenser för rock och låg svårighetsgrad väljer jag låtar som är lätta att sjunga och passar in i deras smak.""
+}
+```"
+rock,1,1.2,3,"```json
+{
+  ""latar"": [""Eye of the Tiger"", ""Wonderwall"", ""Smoke On The Water"", ""I Was Made For Lovin' You"", ""Dancing Queen""],
+  ""motivering"": ""Valda låtar baserat på personens föredragna genrer (rock) och låtar med låg till medium svårighetsgrad (1-3).""
+}
+```"
+rock,1,1.2,4,"```json
+{
+  ""latar"": [""Eye of the Tiger"", ""Wonderwall"", ""Smoke On The Water"", ""I Was Made For Lovin' You"", ""Dancing Queen""],
+  ""motivering"": ""Dessa låtar har lägre svårighetsgrad och passar in på personens smak och sångförmåga (1).""
+}
+```"
+rock,1,1.2,5,"```json
+{
+  ""latar"": [
+    ""Eye of the Tiger"",
+    ""Creep"",
+    ""Wonderwall"",
+    ""I Was Made For Lovin' You"",
+    ""Vatten""
+  ],
+  ""motivering"": ""Baserat på personens preferenser för rock och låg svårighetsgrad, samt en mängd låtar med enkel sång och känsla.""
+}
+```"
+rock,5,1.2,1,"```json
+{""latar"": [""It's My Life"", ""Summer Of '69"", ""Don't Stop Believin'"", ""Creep"", ""Take on Me""], ""motivering"": ""Låtar med rock-inflöde och varierande svårighetsgrad, lämpade för en person med en grundläggande sångförmåga och uppskattning för genren.""}
+```"
+rock,5,1.2,2,"```json
+{
+  ""latar"": [""It's My Life"", ""Summer Of '69"", ""Don't Stop Believin'"", ""Creep"", ""Take on Me""],
+  ""motivering"": ""Baserat på personens smak för rock och låg svårighetsgrad, samt deras sångförmåga på 5, är dessa låtar lämpliga.""
+}
+```"
+rock,5,1.2,3,"```json
+{
+  ""latar"": [""It's My Life"", ""Summer Of '69"", ""Don't Stop Believin'"", ""Creep"", ""Take on Me""],
+  ""motivering"": ""Baserat på personens favoriter och låtns svårighetsgrad (upp till 4) är dessa låtar lämpliga för deras sångförmåga.""
+}
+```"
+rock,5,1.2,4,"```json
+{
+  ""latar"": [""It's My Life"", ""Summer Of '69"", ""Don't Stop Believin'"", ""Take on Me"", ""Sweet Dreams""],
+  ""motivering"": ""Baserat på favoritsångerna och den 5:a sångförmågan, väljer jag låtar från rock och pop med fokus på tillgänglighet och musikaliskt innehåll.""
+}
+```"
+rock,5,1.2,5,"```json
+{
+  ""latar"": [
+    ""It's My Life"",
+    ""Summer Of '69"",
+    ""Don't Stop Believin'"",
+    ""Take on Me"",
+    ""Sweet Dreams""
+  ],
+  ""motivering"": ""Låtar med lättillgängliga melodier och tydliga sånglinjer som passar en sångförmåga på 3. Inga svåra tekniker krävs.""
+}
+```"

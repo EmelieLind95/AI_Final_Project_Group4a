@@ -1,0 +1,91 @@
+﻿titel,artist,genre,tonomfang,hoga_toner,tempo_text,langa_toner,sakerhet,svarighet,niva
+Bohemian Rhapsody,Queen,rock,5.0,5.0,5.0,3.0,4.0,4.5,5
+Livin' On A Prayer,Bon Jovi,rock,4.0,4.0,3.0,3.0,5.0,3.5,4
+It's My Life,Bon Jovi,rock,3.0,4.0,3.0,2.0,5.0,3.0,3
+Sweet Child O' Mine,Guns N' Roses,rock,4.0,5.0,3.0,3.0,5.0,3.75,5
+Highway to Hell,AC/DC,rock,4.0,4.0,3.0,2.0,5.0,3.25,4
+Don't Stop Believin',Journey,rock,4.0,4.0,3.0,3.0,5.0,3.5,4
+Eye of the Tiger,Survivor,rock,3.0,3.0,3.0,2.0,5.0,2.75,2
+Smoke On The Water,Deep Purple,rock,3.0,3.0,2.0,2.0,5.0,2.5,1
+Born To Be Wild,Steppenwolf,rock,3.0,4.0,3.0,2.0,5.0,3.0,3
+Summer Of '69,Bryan Adams,rock,3.0,4.0,3.0,2.0,5.0,3.0,3
+Wonderwall,Oasis,rock,3.0,2.0,3.0,2.0,5.0,2.5,1
+Creep,Radiohead,rock,3.0,3.0,3.0,2.0,5.0,2.75,2
+I Don't Want to Miss a Thing,Aerosmith,rock,4.0,4.0,3.0,3.0,5.0,3.5,4
+I Was Made For Lovin' You,KISS,rock,3.0,3.0,2.0,2.0,5.0,2.5,1
+Nothing Else Matters,Metallica,rock,4.0,3.0,2.0,3.0,5.0,3.0,3
+Thriller,Michael Jackson,pop,4.0,5.0,4.0,3.0,5.0,4.0,5
+Girls Just Want to Have Fun,Cyndi Lauper,pop,3.0,4.0,3.0,2.0,5.0,3.0,3
+Take on Me,a-ha,pop,3.0,4.0,3.0,2.0,5.0,3.0,3
+I Want It That Way,Backstreet Boys,pop,3.0,4.0,3.0,2.0,5.0,3.0,3
+Sweet Dreams,"Eurythmics, Annie Lennox, Dave Stewart",pop,3.0,3.0,3.0,2.0,5.0,2.75,2
+Never Gonna Give You Up,Rick Astley,pop,3.0,4.0,3.0,2.0,5.0,3.0,3
+I'm Still Standing,Elton John,pop,4.0,3.0,3.0,2.0,5.0,3.0,3
+Dancing Queen,ABBA,pop,3.0,3.0,2.0,2.0,5.0,2.5,1
+What's Love Got to Do with It,Tina Turner,pop,3.0,3.0,2.0,3.0,5.0,2.75,2
+Livin' la Vida Loca,Ricky Martin,pop,4.0,5.0,4.0,3.0,5.0,4.0,5
+Stayin Alive,Bee Gees,pop,4.0,3.0,3.0,2.0,5.0,3.0,3
+I Will Survive,Gloria Gaynor,pop,3.0,4.0,2.0,2.0,5.0,2.75,2
+YMCA,Village People,pop,3.0,4.0,3.0,2.0,5.0,3.0,3
+It's Raining Men,The Weather Girls,pop,3.0,4.0,3.0,2.0,5.0,3.0,3
+Sweet Caroline,Neil Diamond,pop,3.0,4.0,3.0,2.0,5.0,3.0,3
+Jolene,Dolly Parton,country,3.0,3.0,2.0,4.0,5.0,3.0,3
+Islands in the Stream,"Dolly Parton, Kenny Rogers",country,3.0,3.0,2.0,3.0,5.0,2.75,2
+"Take Me Home, Country Roads",John Denver,country,3.0,3.0,2.0,4.0,5.0,3.0,3
+The Gambler,Kenny Rogers,country,3.0,2.0,2.0,4.0,5.0,2.75,2
+Man! I Feel Like A Woman!,Shania Twain,country,3.0,4.0,3.0,2.0,5.0,3.0,3
+Achy Breaky Heart,Billy Ray Cyrus,country,3.0,4.0,3.0,2.0,5.0,3.0,3
+"Hey, Good Lookin'","Hank Williams, Drifting Cowboys",country,3.0,2.0,2.0,3.0,4.0,2.5,1
+King Of The Road,Roger Miller,country,3.0,2.0,3.0,3.0,5.0,2.75,2
+Before He Cheats,Carrie Underwood,country,4.0,3.0,3.0,2.0,5.0,3.0,3
+Wagon Wheel,Darius Rucker,country,3.0,3.0,3.0,2.0,5.0,2.75,2
+Sweet Home Alabama,Lynyrd Skynyrd,country,3.0,4.0,3.0,2.0,5.0,3.0,3
+Have You Ever Seen The Rain,Creedence Clearwater Revival,country,3.0,3.0,2.0,4.0,5.0,3.0,3
+Bad Moon Rising,Creedence Clearwater Revival,country,3.0,2.0,3.0,2.0,5.0,2.5,1
+Hotel California,Eagles,country,4.0,3.0,3.0,2.0,5.0,3.0,3
+Life is a Highway,Rascal Flatts,country,3.0,3.0,4.0,2.0,5.0,3.0,3
+Gangsta's Paradise,"Coolio, L.V.",hiphop,3.0,4.0,3.0,2.0,5.0,3.0,3
+California Love,"2Pac, Roger, Dr. Dre",hiphop,3.0,4.0,5.0,2.0,5.0,3.5,4
+Changes,"2Pac, Talent",hiphop,3.0,3.0,4.0,2.0,4.0,3.0,3
+Hypnotize,The Notorious B.I.G.,hiphop,3.0,3.0,4.0,2.0,5.0,3.0,3
+Mo Money Mo Problems,"The Notorious B.I.G., Mase, Diddy",hiphop,3.0,4.0,5.0,2.0,5.0,3.5,4
+Lose Yourself,Eminem,hiphop,4.0,3.0,5.0,2.0,5.0,3.5,4
+In Da Club,50 Cent,hiphop,3.0,3.0,4.0,2.0,5.0,3.0,3
+Still D.R.E.,"Dr. Dre, Snoop Dogg",hiphop,3.0,3.0,4.0,2.0,5.0,3.0,3
+Drop It Like It's Hot,"Snoop Dogg, Pharrell Williams",hiphop,3.0,4.0,5.0,2.0,5.0,3.5,4
+Jump Around,House Of Pain,hiphop,3.0,4.0,5.0,2.0,5.0,3.5,4
+Walk This Way,"Run–D.M.C., Aerosmith",hiphop,3.0,3.0,4.0,2.0,5.0,3.0,3
+I Gotta Feeling,Black Eyed Peas,hiphop,3.0,4.0,5.0,2.0,5.0,3.5,4
+X Gon' Give It To Ya,DMX,hiphop,3.0,4.0,5.0,2.0,5.0,3.5,4
+Feel Good Inc.,Gorillaz,hiphop,3.0,3.0,4.0,2.0,4.0,3.0,3
+Insane in the Brain,Cypress Hill,hiphop,4.0,3.0,5.0,2.0,3.0,3.5,4
+"Juni, Juli, Augusti",Gyllene Tider,svenska hits,3.0,2.0,2.0,4.0,5.0,2.75,2
+Kärleken är evig,Lena Philipsson,svenska hits,3.0,3.0,2.0,4.0,4.0,3.0,3
+Varje gång jag ser dig,Lisa Nilsson,svenska hits,3.0,2.0,2.0,4.0,5.0,2.75,2
+Högt över havet,Arja Saijonmaa,svenska hits,4.0,3.0,2.0,3.0,5.0,3.0,3
+När solen färgar juninatten,Sven-Ingvars,svenska hits,3.0,3.0,2.0,4.0,5.0,3.0,3
+En dag på stranden,Tomas Ledin,svenska hits,3.0,3.0,2.0,4.0,5.0,3.0,3
+Så skimrande var aldrig havet,Marie Fredriksson,svenska hits,3.0,3.0,2.0,4.0,5.0,3.0,3
+Varning på stan,Magnus Uggla,svenska hits,3.0,3.0,3.0,2.0,5.0,2.75,2
+Vatten,Robert Broberg,svenska hits,3.0,2.0,3.0,2.0,4.0,2.5,1
+Växeln hallå,Janne Lucas,svenska hits,3.0,2.0,3.0,2.0,5.0,2.5,1
+Fyra Bugg & en Coca-Cola,Lotta Engberg,svenska hits,3.0,2.0,3.0,2.0,4.0,2.5,1
+En dag,Tommy Nilsson,svenska hits,3.0,2.0,2.0,4.0,5.0,2.75,2
+Husvagn,Galenskaparna & After Shave,svenska hits,3.0,3.0,4.0,2.0,5.0,3.0,3
+Hos dig är jag underbar,Patrik Isaksson,svenska hits,3.0,2.0,3.0,2.0,5.0,2.5,1
+Det är inte lätt att vara ödmjuk,"Mats Rådberg, Rankarna",svenska hits,3.0,3.0,2.0,4.0,5.0,3.0,3
+Last Christmas,Wham!,christmas hits,3.0,3.0,2.0,2.0,5.0,2.5,1
+Rockin' Around The Christmas Tree,Brenda Lee,christmas hits,3.0,3.0,2.0,2.0,5.0,2.5,1
+Let It Snow! Let It Snow! Let It Snow!,Dean Martin,christmas hits,2.0,2.0,3.0,3.0,5.0,2.5,1
+White Christmas,Josh Groban,christmas hits,3.0,3.0,2.0,4.0,5.0,3.0,3
+Santa Claus Is Comin' To Town,The Temptations,christmas hits,3.0,4.0,3.0,2.0,5.0,3.0,3
+Driving Home for Christmas,Chris Rea,christmas hits,3.0,2.0,3.0,4.0,4.0,3.0,3
+Feliz Navidad,Kacey Musgraves,christmas hits,3.0,3.0,2.0,3.0,5.0,2.75,2
+Run Rudolph Run,Chuck Berry,christmas hits,3.0,3.0,3.0,2.0,5.0,2.75,2
+It's Beginning to Look a Lot like Christmas,Michael Bublé,christmas hits,3.0,3.0,2.0,4.0,5.0,3.0,3
+Have Yourself A Merry Little Christmas,Sam Smith,christmas hits,3.0,3.0,2.0,4.0,5.0,3.0,3
+"Baby, It's Cold Outside",Dean Martin,christmas hits,3.0,3.0,2.0,4.0,5.0,3.0,3
+O Holy Night,Josh Groban,christmas hits,4.0,5.0,3.0,3.0,5.0,3.75,5
+Rudolph The Red-Nosed Reindeer,Dean Martin,christmas hits,2.0,3.0,2.0,3.0,5.0,2.5,1
+Fairytale of New York,"The Pogues, Kirsty MacColl",christmas hits,4.0,3.0,4.0,2.0,5.0,3.25,4
+Mer jul,Adolphson & Falk,christmas hits,3.0,3.0,2.0,2.0,5.0,2.5,1
