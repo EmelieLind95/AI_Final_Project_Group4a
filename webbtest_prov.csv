@@ -1,0 +1,10 @@
+﻿test,nummer,tid,formaga,favoriter,valjare,titel,gillar,klarar
+1,838529,2026-12-30 13:57,2.0,Det är inte lätt att vara ödmjuk | Drop It Like It's Hot | Thriller,språkmodellen,Creep,2.0,4.0
+1,838529,2026-12-30 13:57,2.0,Det är inte lätt att vara ödmjuk | Drop It Like It's Hot | Thriller,språkmodellen,Sweet Dreams,1.0,1.0
+1,838529,2026-12-30 13:57,2.0,Det är inte lätt att vara ödmjuk | Drop It Like It's Hot | Thriller,språkmodellen,I Will Survive,2.0,3.0
+1,838529,2026-12-30 13:57,2.0,Det är inte lätt att vara ödmjuk | Drop It Like It's Hot | Thriller,kNN,I Will Survive,2.0,3.0
+1,838529,2026-12-30 13:57,2.0,Det är inte lätt att vara ödmjuk | Drop It Like It's Hot | Thriller,kNN,Sweet Dreams,1.0,1.0
+1,838529,2026-12-30 13:57,2.0,Det är inte lätt att vara ödmjuk | Drop It Like It's Hot | Thriller,kNN,Smoke On The Water,5.0,3.0
+1,838529,2026-12-30 13:57,2.0,Det är inte lätt att vara ödmjuk | Drop It Like It's Hot | Thriller,slumpen,Smoke On The Water,5.0,3.0
+1,838529,2026-12-30 13:57,2.0,Det är inte lätt att vara ödmjuk | Drop It Like It's Hot | Thriller,slumpen,Varning på stan,3.0,4.0
+1,838529,2026-12-30 13:57,2.0,Det är inte lätt att vara ödmjuk | Drop It Like It's Hot | Thriller,slumpen,Bad Moon Rising,5.0,5.0
