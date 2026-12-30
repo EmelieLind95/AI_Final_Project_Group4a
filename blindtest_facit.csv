@@ -1,0 +1,82 @@
+﻿omgang,person,formaga,favoriter,valjare,titel
+1,person1,2.0,YMCA | Kärleken är evig | It's My Life,kNN,Varje gång jag ser dig
+1,person1,2.0,YMCA | Kärleken är evig | It's My Life,språkmodellen,What's Love Got to Do with It
+1,person1,2.0,YMCA | Kärleken är evig | It's My Life,språkmodellen,Creep
+1,person1,2.0,YMCA | Kärleken är evig | It's My Life,slumpen,I Will Survive
+1,person1,2.0,YMCA | Kärleken är evig | It's My Life,kNN,Växeln hallå
+1,person1,2.0,YMCA | Kärleken är evig | It's My Life,slumpen,Fyra Bugg & en Coca-Cola
+1,person1,2.0,YMCA | Kärleken är evig | It's My Life,kNN,En dag
+1,person1,2.0,YMCA | Kärleken är evig | It's My Life,slumpen,Sweet Dreams
+1,person1,2.0,YMCA | Kärleken är evig | It's My Life,språkmodellen,I Will Survive
+1,person2,3.0,"Varning på stan | Hotel California | Take Me Home, Country Roads",slumpen,Hypnotize
+1,person2,3.0,"Varning på stan | Hotel California | Take Me Home, Country Roads",slumpen,Santa Claus Is Comin' To Town
+1,person2,3.0,"Varning på stan | Hotel California | Take Me Home, Country Roads",språkmodellen,Take on Me
+1,person2,3.0,"Varning på stan | Hotel California | Take Me Home, Country Roads",kNN,Smoke On The Water
+1,person2,3.0,"Varning på stan | Hotel California | Take Me Home, Country Roads",kNN,Wagon Wheel
+1,person2,3.0,"Varning på stan | Hotel California | Take Me Home, Country Roads",språkmodellen,Girls Just Want to Have Fun
+1,person2,3.0,"Varning på stan | Hotel California | Take Me Home, Country Roads",språkmodellen,Dancing Queen
+1,person2,3.0,"Varning på stan | Hotel California | Take Me Home, Country Roads",slumpen,Feel Good Inc.
+1,person2,3.0,"Varning på stan | Hotel California | Take Me Home, Country Roads",kNN,Man! I Feel Like A Woman!
+1,person3,5.0,Livin' On A Prayer | Don't Stop Believin' | I Will Survive,kNN,Dancing Queen
+1,person3,5.0,Livin' On A Prayer | Don't Stop Believin' | I Will Survive,kNN,Smoke On The Water
+1,person3,5.0,Livin' On A Prayer | Don't Stop Believin' | I Will Survive,slumpen,Creep
+1,person3,5.0,Livin' On A Prayer | Don't Stop Believin' | I Will Survive,språkmodellen,Sweet Caroline
+1,person3,5.0,Livin' On A Prayer | Don't Stop Believin' | I Will Survive,slumpen,Have Yourself A Merry Little Christmas
+1,person3,5.0,Livin' On A Prayer | Don't Stop Believin' | I Will Survive,språkmodellen,Växeln hallå
+1,person3,5.0,Livin' On A Prayer | Don't Stop Believin' | I Will Survive,kNN,Girls Just Want to Have Fun
+1,person3,5.0,Livin' On A Prayer | Don't Stop Believin' | I Will Survive,slumpen,Insane in the Brain
+1,person3,5.0,Livin' On A Prayer | Don't Stop Believin' | I Will Survive,språkmodellen,Girls Just Want to Have Fun
+2,person1,2.0,I Was Made For Lovin' You | Livin' la Vida Loca | Husvagn,kNN,Sweet Dreams
+2,person1,2.0,I Was Made For Lovin' You | Livin' la Vida Loca | Husvagn,slumpen,Wagon Wheel
+2,person1,2.0,I Was Made For Lovin' You | Livin' la Vida Loca | Husvagn,kNN,Växeln hallå
+2,person1,2.0,I Was Made For Lovin' You | Livin' la Vida Loca | Husvagn,kNN,Run Rudolph Run
+2,person1,2.0,I Was Made For Lovin' You | Livin' la Vida Loca | Husvagn,språkmodellen,"Hey, Good Lookin'"
+2,person1,2.0,I Was Made For Lovin' You | Livin' la Vida Loca | Husvagn,språkmodellen,Sweet Dreams
+2,person1,2.0,I Was Made For Lovin' You | Livin' la Vida Loca | Husvagn,språkmodellen,Feliz Navidad
+2,person1,2.0,I Was Made For Lovin' You | Livin' la Vida Loca | Husvagn,slumpen,Mer jul
+2,person1,2.0,I Was Made For Lovin' You | Livin' la Vida Loca | Husvagn,slumpen,King Of The Road
+2,person2,3.0,Mer jul | Livin' On A Prayer | The Gambler,kNN,Santa Claus Is Comin' To Town
+2,person2,3.0,Mer jul | Livin' On A Prayer | The Gambler,slumpen,En dag
+2,person2,3.0,Mer jul | Livin' On A Prayer | The Gambler,språkmodellen,I Was Made For Lovin' You
+2,person2,3.0,Mer jul | Livin' On A Prayer | The Gambler,kNN,Smoke On The Water
+2,person2,3.0,Mer jul | Livin' On A Prayer | The Gambler,slumpen,Så skimrande var aldrig havet
+2,person2,3.0,Mer jul | Livin' On A Prayer | The Gambler,slumpen,Changes
+2,person2,3.0,Mer jul | Livin' On A Prayer | The Gambler,språkmodellen,Sweet Caroline
+2,person2,3.0,Mer jul | Livin' On A Prayer | The Gambler,språkmodellen,King Of The Road
+2,person2,3.0,Mer jul | Livin' On A Prayer | The Gambler,kNN,Man! I Feel Like A Woman!
+2,person3,5.0,Nothing Else Matters | It's Raining Men | Man! I Feel Like A Woman!,språkmodellen,Wonderwall
+2,person3,5.0,Nothing Else Matters | It's Raining Men | Man! I Feel Like A Woman!,slumpen,Feliz Navidad
+2,person3,5.0,Nothing Else Matters | It's Raining Men | Man! I Feel Like A Woman!,kNN,Hotel California
+2,person3,5.0,Nothing Else Matters | It's Raining Men | Man! I Feel Like A Woman!,språkmodellen,Sweet Child O' Mine
+2,person3,5.0,Nothing Else Matters | It's Raining Men | Man! I Feel Like A Woman!,språkmodellen,Girls Just Want to Have Fun
+2,person3,5.0,Nothing Else Matters | It's Raining Men | Man! I Feel Like A Woman!,kNN,Hos dig är jag underbar
+2,person3,5.0,Nothing Else Matters | It's Raining Men | Man! I Feel Like A Woman!,slumpen,Bad Moon Rising
+2,person3,5.0,Nothing Else Matters | It's Raining Men | Man! I Feel Like A Woman!,slumpen,I Will Survive
+2,person3,5.0,Nothing Else Matters | It's Raining Men | Man! I Feel Like A Woman!,kNN,Wagon Wheel
+3,person1,2.0,Vatten | En dag på stranden | Driving Home for Christmas,språkmodellen,I Will Survive
+3,person1,2.0,Vatten | En dag på stranden | Driving Home for Christmas,språkmodellen,Creep
+3,person1,2.0,Vatten | En dag på stranden | Driving Home for Christmas,kNN,Varning på stan
+3,person1,2.0,Vatten | En dag på stranden | Driving Home for Christmas,kNN,Mer jul
+3,person1,2.0,Vatten | En dag på stranden | Driving Home for Christmas,kNN,Feliz Navidad
+3,person1,2.0,Vatten | En dag på stranden | Driving Home for Christmas,slumpen,The Gambler
+3,person1,2.0,Vatten | En dag på stranden | Driving Home for Christmas,slumpen,Varje gång jag ser dig
+3,person1,2.0,Vatten | En dag på stranden | Driving Home for Christmas,språkmodellen,Varje gång jag ser dig
+3,person1,2.0,Vatten | En dag på stranden | Driving Home for Christmas,slumpen,Dancing Queen
+3,person2,3.0,"Life is a Highway | Juni, Juli, Augusti | När solen färgar juninatten",kNN,Dancing Queen
+3,person2,3.0,"Life is a Highway | Juni, Juli, Augusti | När solen färgar juninatten",slumpen,Växeln hallå
+3,person2,3.0,"Life is a Highway | Juni, Juli, Augusti | När solen färgar juninatten",språkmodellen,Stayin Alive
+3,person2,3.0,"Life is a Highway | Juni, Juli, Augusti | När solen färgar juninatten",kNN,En dag
+3,person2,3.0,"Life is a Highway | Juni, Juli, Augusti | När solen färgar juninatten",språkmodellen,Sweet Caroline
+3,person2,3.0,"Life is a Highway | Juni, Juli, Augusti | När solen färgar juninatten",kNN,It's My Life
+3,person2,3.0,"Life is a Highway | Juni, Juli, Augusti | När solen färgar juninatten",slumpen,Dancing Queen
+3,person2,3.0,"Life is a Highway | Juni, Juli, Augusti | När solen färgar juninatten",språkmodellen,En dag på stranden
+3,person2,3.0,"Life is a Highway | Juni, Juli, Augusti | När solen färgar juninatten",slumpen,Varning på stan
+3,person3,5.0,I Don't Want to Miss a Thing | Thriller | Sweet Child O' Mine,språkmodellen,Dancing Queen
+3,person3,5.0,I Don't Want to Miss a Thing | Thriller | Sweet Child O' Mine,kNN,Highway to Hell
+3,person3,5.0,I Don't Want to Miss a Thing | Thriller | Sweet Child O' Mine,slumpen,Fyra Bugg & en Coca-Cola
+3,person3,5.0,I Don't Want to Miss a Thing | Thriller | Sweet Child O' Mine,kNN,Don't Stop Believin'
+3,person3,5.0,I Don't Want to Miss a Thing | Thriller | Sweet Child O' Mine,språkmodellen,Rockin' Around The Christmas Tree
+3,person3,5.0,I Don't Want to Miss a Thing | Thriller | Sweet Child O' Mine,slumpen,Don't Stop Believin'
+3,person3,5.0,I Don't Want to Miss a Thing | Thriller | Sweet Child O' Mine,språkmodellen,What's Love Got to Do with It
+3,person3,5.0,I Don't Want to Miss a Thing | Thriller | Sweet Child O' Mine,kNN,It's My Life
+3,person3,5.0,I Don't Want to Miss a Thing | Thriller | Sweet Child O' Mine,slumpen,Walk This Way
