@@ -1,0 +1,28 @@
+﻿test,nummer,tid,formaga,favoriter,valjare,titel,gillar,klarar
+1,46644,2026-12-31 20:19,3.0,Bohemian Rhapsody | En dag | Hos dig är jag underbar,språkmodellen,Creep,1.0,1.0
+1,46644,2026-12-31 20:19,3.0,Bohemian Rhapsody | En dag | Hos dig är jag underbar,språkmodellen,I Will Survive,4.0,3.0
+1,46644,2026-12-31 20:19,3.0,Bohemian Rhapsody | En dag | Hos dig är jag underbar,språkmodellen,Summer Of '69,2.0,2.0
+1,46644,2026-12-31 20:19,3.0,Bohemian Rhapsody | En dag | Hos dig är jag underbar,kNN,I Want It That Way,3.0,3.0
+1,46644,2026-12-31 20:19,3.0,Bohemian Rhapsody | En dag | Hos dig är jag underbar,kNN,Gangsta's Paradise,2.0,1.0
+1,46644,2026-12-31 20:19,3.0,Bohemian Rhapsody | En dag | Hos dig är jag underbar,kNN,"Take Me Home, Country Roads",4.0,4.0
+1,46644,2026-12-31 20:19,3.0,Bohemian Rhapsody | En dag | Hos dig är jag underbar,slumpen,Jolene,3.0,4.0
+1,46644,2026-12-31 20:19,3.0,Bohemian Rhapsody | En dag | Hos dig är jag underbar,slumpen,Girls Just Want to Have Fun,2.0,2.0
+1,46644,2026-12-31 20:19,3.0,Bohemian Rhapsody | En dag | Hos dig är jag underbar,slumpen,Still D.R.E.,1.0,1.0
+2,3169,2026-12-31 22:07,1.0,Husvagn | Nothing Else Matters | Summer Of '69,språkmodellen,Fyra Bugg & en Coca-Cola,2.0,4.0
+2,3169,2026-12-31 22:07,1.0,Husvagn | Nothing Else Matters | Summer Of '69,språkmodellen,Växeln hallå,3.0,4.0
+2,3169,2026-12-31 22:07,1.0,Husvagn | Nothing Else Matters | Summer Of '69,språkmodellen,Rockin' Around The Christmas Tree,4.0,3.0
+2,3169,2026-12-31 22:07,1.0,Husvagn | Nothing Else Matters | Summer Of '69,kNN,Smoke On The Water,4.0,1.0
+2,3169,2026-12-31 22:07,1.0,Husvagn | Nothing Else Matters | Summer Of '69,kNN,Hos dig är jag underbar,3.0,3.0
+2,3169,2026-12-31 22:07,1.0,Husvagn | Nothing Else Matters | Summer Of '69,kNN,Vatten,3.0,4.0
+2,3169,2026-12-31 22:07,1.0,Husvagn | Nothing Else Matters | Summer Of '69,slumpen,Fyra Bugg & en Coca-Cola,2.0,4.0
+2,3169,2026-12-31 22:07,1.0,Husvagn | Nothing Else Matters | Summer Of '69,slumpen,Vatten,3.0,4.0
+2,3169,2026-12-31 22:07,1.0,Husvagn | Nothing Else Matters | Summer Of '69,slumpen,Dancing Queen,4.0,3.0
+3,700898,2027-01-01 00:46,3.0,Bad Moon Rising | Born To Be Wild | King Of The Road,språkmodellen,Creep,2.0,2.0
+3,700898,2027-01-01 00:46,3.0,Bad Moon Rising | Born To Be Wild | King Of The Road,språkmodellen,Sweet Caroline,3.0,4.0
+3,700898,2027-01-01 00:46,3.0,Bad Moon Rising | Born To Be Wild | King Of The Road,språkmodellen,Walk This Way,3.0,1.0
+3,700898,2027-01-01 00:46,3.0,Bad Moon Rising | Born To Be Wild | King Of The Road,kNN,Wagon Wheel,3.0,1.0
+3,700898,2027-01-01 00:46,3.0,Bad Moon Rising | Born To Be Wild | King Of The Road,kNN,Hotel California,5.0,4.0
+3,700898,2027-01-01 00:46,3.0,Bad Moon Rising | Born To Be Wild | King Of The Road,kNN,Mer jul,4.0,4.0
+3,700898,2027-01-01 00:46,3.0,Bad Moon Rising | Born To Be Wild | King Of The Road,slumpen,I'm Still Standing,4.0,4.0
+3,700898,2027-01-01 00:46,3.0,Bad Moon Rising | Born To Be Wild | King Of The Road,slumpen,Hos dig är jag underbar,3.0,4.0
+3,700898,2027-01-01 00:46,3.0,Bad Moon Rising | Born To Be Wild | King Of The Road,slumpen,Changes,1.0,1.0
