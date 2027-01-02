@@ -71,3 +71,30 @@
 8,184053,2027-01-01 12:46,3.0,Fairytale of New York | Have You Ever Seen The Rain | I'm Still Standing,slumpen,Creep,4.0,4.0
 8,184053,2027-01-01 12:46,3.0,Fairytale of New York | Have You Ever Seen The Rain | I'm Still Standing,slumpen,Husvagn,4.0,5.0
 8,184053,2027-01-01 12:46,3.0,Fairytale of New York | Have You Ever Seen The Rain | I'm Still Standing,slumpen,Sweet Caroline,3.0,2.0
+9,15742,2027-01-02 11:06,1.0,Life is a Highway | Mo Money Mo Problems | Husvagn,språkmodellen,Wonderwall,3.0,3.0
+9,15742,2027-01-02 11:06,1.0,Life is a Highway | Mo Money Mo Problems | Husvagn,språkmodellen,Rockin' Around The Christmas Tree,2.0,2.0
+9,15742,2027-01-02 11:06,1.0,Life is a Highway | Mo Money Mo Problems | Husvagn,språkmodellen,"Hey, Good Lookin'",1.0,2.0
+9,15742,2027-01-02 11:06,1.0,Life is a Highway | Mo Money Mo Problems | Husvagn,kNN,Smoke On The Water,2.0,2.0
+9,15742,2027-01-02 11:06,1.0,Life is a Highway | Mo Money Mo Problems | Husvagn,kNN,I Was Made For Lovin' You,2.0,2.0
+9,15742,2027-01-02 11:06,1.0,Life is a Highway | Mo Money Mo Problems | Husvagn,kNN,Växeln hallå,1.0,1.0
+9,15742,2027-01-02 11:06,1.0,Life is a Highway | Mo Money Mo Problems | Husvagn,slumpen,"Hey, Good Lookin'",1.0,2.0
+9,15742,2027-01-02 11:06,1.0,Life is a Highway | Mo Money Mo Problems | Husvagn,slumpen,Bad Moon Rising,5.0,5.0
+9,15742,2027-01-02 11:06,1.0,Life is a Highway | Mo Money Mo Problems | Husvagn,slumpen,I Was Made For Lovin' You,2.0,2.0
+10,694762,2027-01-02 13:13,1.0,Bad Moon Rising | Born To Be Wild | Highway to Hell,språkmodellen,"Hey, Good Lookin'",3.0,3.0
+10,694762,2027-01-02 13:13,1.0,Bad Moon Rising | Born To Be Wild | Highway to Hell,språkmodellen,Vatten,3.0,3.0
+10,694762,2027-01-02 13:13,1.0,Bad Moon Rising | Born To Be Wild | Highway to Hell,språkmodellen,Let It Snow! Let It Snow! Let It Snow!,2.0,3.0
+10,694762,2027-01-02 13:13,1.0,Bad Moon Rising | Born To Be Wild | Highway to Hell,kNN,Mer jul,2.0,3.0
+10,694762,2027-01-02 13:13,1.0,Bad Moon Rising | Born To Be Wild | Highway to Hell,kNN,Hos dig är jag underbar,3.0,2.0
+10,694762,2027-01-02 13:13,1.0,Bad Moon Rising | Born To Be Wild | Highway to Hell,kNN,Wonderwall,3.0,2.0
+10,694762,2027-01-02 13:13,1.0,Bad Moon Rising | Born To Be Wild | Highway to Hell,slumpen,Hos dig är jag underbar,3.0,2.0
+10,694762,2027-01-02 13:13,1.0,Bad Moon Rising | Born To Be Wild | Highway to Hell,slumpen,Dancing Queen,2.0,2.0
+10,694762,2027-01-02 13:13,1.0,Bad Moon Rising | Born To Be Wild | Highway to Hell,slumpen,Fyra Bugg & en Coca-Cola,1.0,3.0
+11,394246,2027-01-02 13:20,1.0,Creep | Dancing Queen | Hos dig är jag underbar,språkmodellen,Fyra Bugg & en Coca-Cola,5.0,3.0
+11,394246,2027-01-02 13:20,1.0,Creep | Dancing Queen | Hos dig är jag underbar,språkmodellen,Växeln hallå,3.0,3.0
+11,394246,2027-01-02 13:20,1.0,Creep | Dancing Queen | Hos dig är jag underbar,språkmodellen,Let It Snow! Let It Snow! Let It Snow!,5.0,3.0
+11,394246,2027-01-02 13:20,1.0,Creep | Dancing Queen | Hos dig är jag underbar,kNN,Smoke On The Water,5.0,3.0
+11,394246,2027-01-02 13:20,1.0,Creep | Dancing Queen | Hos dig är jag underbar,kNN,Mer jul,2.0,5.0
+11,394246,2027-01-02 13:20,1.0,Creep | Dancing Queen | Hos dig är jag underbar,kNN,Vatten,1.0,3.0
+11,394246,2027-01-02 13:20,1.0,Creep | Dancing Queen | Hos dig är jag underbar,slumpen,Fyra Bugg & en Coca-Cola,5.0,3.0
+11,394246,2027-01-02 13:20,1.0,Creep | Dancing Queen | Hos dig är jag underbar,slumpen,Rockin' Around The Christmas Tree,1.0,1.0
+11,394246,2027-01-02 13:20,1.0,Creep | Dancing Queen | Hos dig är jag underbar,slumpen,Last Christmas,5.0,3.0
