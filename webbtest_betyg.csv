@@ -1,0 +1,37 @@
+﻿test,nummer,tid,formaga,favoriter,valjare,titel,gillar,klarar
+1,638237,2027-01-01 12:05,3.0,"Girls Just Want to Have Fun | Don't Stop Believin' | Take Me Home, Country Roads",språkmodellen,Feel Good Inc.,1.0,1.0
+1,638237,2027-01-01 12:05,3.0,"Girls Just Want to Have Fun | Don't Stop Believin' | Take Me Home, Country Roads",språkmodellen,I'm Still Standing,5.0,4.0
+1,638237,2027-01-01 12:05,3.0,"Girls Just Want to Have Fun | Don't Stop Believin' | Take Me Home, Country Roads",språkmodellen,Summer Of '69,2.0,5.0
+1,638237,2027-01-01 12:05,3.0,"Girls Just Want to Have Fun | Don't Stop Believin' | Take Me Home, Country Roads",kNN,Smoke On The Water,2.0,2.0
+1,638237,2027-01-01 12:05,3.0,"Girls Just Want to Have Fun | Don't Stop Believin' | Take Me Home, Country Roads",kNN,Man! I Feel Like A Woman!,5.0,5.0
+1,638237,2027-01-01 12:05,3.0,"Girls Just Want to Have Fun | Don't Stop Believin' | Take Me Home, Country Roads",kNN,En dag,1.0,4.0
+1,638237,2027-01-01 12:05,3.0,"Girls Just Want to Have Fun | Don't Stop Believin' | Take Me Home, Country Roads",slumpen,Bad Moon Rising,4.0,4.0
+1,638237,2027-01-01 12:05,3.0,"Girls Just Want to Have Fun | Don't Stop Believin' | Take Me Home, Country Roads",slumpen,Sweet Home Alabama,4.0,5.0
+1,638237,2027-01-01 12:05,3.0,"Girls Just Want to Have Fun | Don't Stop Believin' | Take Me Home, Country Roads",slumpen,Walk This Way,4.0,2.0
+2,44201,2027-01-01 12:10,2.0,What's Love Got to Do with It | Summer Of '69 | Jolene,språkmodellen,I Will Survive,5.0,3.0
+2,44201,2027-01-01 12:10,2.0,What's Love Got to Do with It | Summer Of '69 | Jolene,språkmodellen,Creep,2.0,3.0
+2,44201,2027-01-01 12:10,2.0,What's Love Got to Do with It | Summer Of '69 | Jolene,språkmodellen,Run Rudolph Run,2.0,3.0
+2,44201,2027-01-01 12:10,2.0,What's Love Got to Do with It | Summer Of '69 | Jolene,kNN,Smoke On The Water,4.0,2.0
+2,44201,2027-01-01 12:10,2.0,What's Love Got to Do with It | Summer Of '69 | Jolene,kNN,Feliz Navidad,3.0,3.0
+2,44201,2027-01-01 12:10,2.0,What's Love Got to Do with It | Summer Of '69 | Jolene,kNN,Sweet Dreams,5.0,4.0
+2,44201,2027-01-01 12:10,2.0,What's Love Got to Do with It | Summer Of '69 | Jolene,slumpen,Varning på stan,3.0,5.0
+2,44201,2027-01-01 12:10,2.0,What's Love Got to Do with It | Summer Of '69 | Jolene,slumpen,"Hey, Good Lookin'",3.0,4.0
+2,44201,2027-01-01 12:10,2.0,What's Love Got to Do with It | Summer Of '69 | Jolene,slumpen,Last Christmas,2.0,3.0
+3,703078,2027-01-01 12:33,2.0,Bad Moon Rising | Born To Be Wild | It's Raining Men,språkmodellen,King Of The Road,4.0,3.0
+3,703078,2027-01-01 12:33,2.0,Bad Moon Rising | Born To Be Wild | It's Raining Men,språkmodellen,What's Love Got to Do with It,5.0,2.0
+3,703078,2027-01-01 12:33,2.0,Bad Moon Rising | Born To Be Wild | It's Raining Men,språkmodellen,I Will Survive,5.0,2.0
+3,703078,2027-01-01 12:33,2.0,Bad Moon Rising | Born To Be Wild | It's Raining Men,kNN,Mer jul,4.0,3.0
+3,703078,2027-01-01 12:33,2.0,Bad Moon Rising | Born To Be Wild | It's Raining Men,kNN,Wagon Wheel,3.0,2.0
+3,703078,2027-01-01 12:33,2.0,Bad Moon Rising | Born To Be Wild | It's Raining Men,kNN,Run Rudolph Run,4.0,3.0
+3,703078,2027-01-01 12:33,2.0,Bad Moon Rising | Born To Be Wild | It's Raining Men,slumpen,Hos dig är jag underbar,4.0,2.0
+3,703078,2027-01-01 12:33,2.0,Bad Moon Rising | Born To Be Wild | It's Raining Men,slumpen,Dancing Queen,5.0,2.0
+3,703078,2027-01-01 12:33,2.0,Bad Moon Rising | Born To Be Wild | It's Raining Men,slumpen,The Gambler,5.0,2.0
+4,184053,2027-01-01 12:46,3.0,Fairytale of New York | Have You Ever Seen The Rain | I'm Still Standing,språkmodellen,En dag på stranden,3.0,1.0
+4,184053,2027-01-01 12:46,3.0,Fairytale of New York | Have You Ever Seen The Rain | I'm Still Standing,språkmodellen,Man! I Feel Like A Woman!,4.0,3.0
+4,184053,2027-01-01 12:46,3.0,Fairytale of New York | Have You Ever Seen The Rain | I'm Still Standing,språkmodellen,Sweet Dreams,4.0,4.0
+4,184053,2027-01-01 12:46,3.0,Fairytale of New York | Have You Ever Seen The Rain | I'm Still Standing,kNN,Wagon Wheel,4.0,3.0
+4,184053,2027-01-01 12:46,3.0,Fairytale of New York | Have You Ever Seen The Rain | I'm Still Standing,kNN,Hotel California,5.0,4.0
+4,184053,2027-01-01 12:46,3.0,Fairytale of New York | Have You Ever Seen The Rain | I'm Still Standing,kNN,Man! I Feel Like A Woman!,4.0,3.0
+4,184053,2027-01-01 12:46,3.0,Fairytale of New York | Have You Ever Seen The Rain | I'm Still Standing,slumpen,Creep,4.0,4.0
+4,184053,2027-01-01 12:46,3.0,Fairytale of New York | Have You Ever Seen The Rain | I'm Still Standing,slumpen,Husvagn,4.0,5.0
+4,184053,2027-01-01 12:46,3.0,Fairytale of New York | Have You Ever Seen The Rain | I'm Still Standing,slumpen,Sweet Caroline,3.0,2.0
